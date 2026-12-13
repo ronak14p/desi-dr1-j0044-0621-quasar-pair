@@ -1,0 +1,79 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:52 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:52	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F255%2F30&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_22550030
+#Name: J/ApJS/255/30
+#Title: VLASS QL Ep.1 Catalog, CIRADA version (Gordon+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/255/30	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/255/30	    IVOID of underlying data collection
+#INFO	creator=Gordon Y.A.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..255...30G	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/255/30	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22550030	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-02-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B0:	eq_FK4 B0
+#Table	J_ApJS_255_30_comp:
+#Name: J/ApJS/255/30/comp
+#Title: Detected components and properties
+#Column	CompName	(A31)	IAU name of the component, VLASS1QLCIR JHHMMSS.ss+DDMMSS.s (Component) (1)	[ucd=meta.id;meta.main]
+#Column	CompId	(I4)	[-588/218] The PyBDSF ID of the component in the subtile (Component) (2)	[ucd=meta.id]
+#Column	RAJ2000	(F12.8)	[0.0/360.0] Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F12.8)	[-40.02/89.83] Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Ftot	(F9.3)	The integrated flux density of the component in the S-band (2-4GHz) (Total_flux) (3)	[ucd=phot.flux.density;em.radio.1500-3000MHz]
+#Column	e_Ftot	(F7.3)	1-sigma uncertainty in total flux (E_Total_f) (3)	[ucd=stat.error]
+#Column	Fpeak	(F8.3)	Peak brightness of the component in the S-band (2-4GHz) (Peak_flux) (3)	[ucd=phot.flux.density;em.radio.1500-3000MHz]
+#Column	e_Fpeak	(F6.3)	1-sigma uncertainty in peak flux (E_Peak_fl) (3)	[ucd=stat.error]
+#Column	Islrms	(F6.3)	Local rms noise of the flux island (Isl_rms)	[ucd=stat.stdev;phot.flux.density]
+#Column	SCode	(A1)	[SCME] Component type (S_Code) (4)	[ucd=meta.code]
+#Column	DCMaj	(F8.4)	? Major axis of the component fit after deconvolution from the VLASS beam (DC_Maj) (3)	[ucd=phys.angSize]
+#Column	DCMin	(F8.4)	? Minor axis of the component fit after deconvolution from the VLASS beam (DC_Min) (3)	[ucd=phys.angSize;src]
+#Column	DCPA	(F8.4)	? Position angle of the component fit after deconvolution from the VLASS beam (DC_PA) (3)	[ucd=pos.posAng;meta.modelled]
+#Column	Subtile	(A14)	Name of the Subtile the component was detected in (Subtile)	[ucd=obs.field]
+#Column	NVSSdist	(F10.5)	Angular separation from the nearest NVSS source (NVSS_dist) (6)	[ucd=pos.angDistance]
+#Column	FIRSTdist	(F12.5)	Angular separation from the nearest FIRST source (FIRST_dis) (7)	[ucd=pos.angDistance]
+#Column	PeakToRing	(F9.4)	? Ratio of maximum brightness within 5" of the component to the maximum brightness in an annulus centred on the component with inner and outer radii of 5" and 10" (Peak_to_r) (8)	[ucd=phot.flux;arith.ratio]
+#Column	DupFlag	(I1)	[0/2] Flag to identify duplicate detections (Duplicate) (9)	[ucd=meta.code]
+#Column	QualFlag	(I1)	[0/7] Flag to denote the Quality of the detection (Quality_f) (10)	[ucd=meta.code.qual]
+#Column	NNdist	(F10.5)	? Angular separation from nearest other fitted component in the catalog after accounting for duplicates (NN_dist) (3)	[ucd=pos.angDistance]
+#Column	MainSample	(I1)	[0/1] Part of the main sample used for the scientific analyses presented in the paper (main_samp) (11)	[ucd=meta.code]
+#Column	QLcutout	(a237)	Link to a 3 arcminute square cutout of the component (QL_cutout)	[ucd=meta.ref.url]
+CompName	CompId	RAJ2000	DEJ2000	Ftot	e_Ftot	Fpeak	e_Fpeak	Islrms	SCode	DCMaj	DCMin	DCPA	Subtile	NVSSdist	FIRSTdist	PeakToRing	DupFlag	QualFlag	NNdist	MainSample	QLcutout
+ 	 	deg	deg	mJy	mJy	mJy/beam	mJy/beam	mJy/beam	 	arcsec	arcsec	deg	 	arcsec	arcsec	 	 	 	arcsec	 	
+-------------------------------	----	------------	------------	---------	-------	--------	------	------	-	--------	--------	--------	--------------	----------	------------	---------	-	-	----------	-	---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+VLASS1QLCIR J000000.04+800045.6	  90	000.00017676	+80.01266745	    0.819	  0.319	   0.753	 0.166	 0.173	C	  2.1369	  0.0000	 47.0511	J001131+803000	   2.62177	101649.61974	   1.2459	0	2	   4.09000	0	https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=ad%3AVLASS%2FVLASS1.1.ql.T30t01.J001131%2B803000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits&RUNID%3Db0pk2dkbnhixgjl4&CIRCLE=0.00017675657877000002+80.01266744553764+0.025
+
+#Table	J_ApJS_255_30_subtile:
+#Name: J/ApJS/255/30/subtile
+#Title: Subtile metadata
+#Column	Subtile	(A14)	Name of the Quick Look image, JHHMMSS+DDMMSS (Subtile)	[ucd=obs.field]
+#Column	Tile	(A6)	The VLASS tile that this subtile is taken from (Tile) (1)	[ucd=obs.field]
+#Column	Epoch	(F4.1)	The epoch and sub-epoch of VLASS this Subtile is taken from (Epoch)	[ucd=time.epoch]
+#Column	Bmaj	(F9.4)	Major axis of the VLASS beam in this subtile (BMAJ)	[ucd=phys.angSize;instr.beam]
+#Column	Bmin	(F9.4)	Minor axis of the VLASS beam in this subtile (BMIN)	[ucd=phys.angSize;instr.beam]
+#Column	BPA	(F9.4)	[-90/90] Position angle of the VLASS beam in this subtile (BPA)	[ucd=pos.posAng;instr.beam]
+#Column	Obs	(A19)	Date and time of observation (DATE-OBS)	[ucd=time.epoch;obs]
+#Column	RAObs	(F12.8)	Observation Right Ascension, at epoch Obs.date (OBSRA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEObs	(F12.8)	Observation Declination, at epoch Obs.date (OBSDEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Field	(I5)	NRAO name of VLASS field (FIELD)	[ucd=meta.id;obs.field]
+#Column	Fpmax	(F9.4)	Peak flux of the brightest component in this subtile (Peak_flux_max)	[ucd=phot.flux.density;em.radio.1500-3000MHz]
+#Column	_RA.icrs	(F12.8)	Right ascension (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F12.8)	Declination (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+Subtile	Tile	Epoch	Bmaj	Bmin	BPA	Obs	RAObs	DEObs	Field	Fpmax	_RA.icrs	_DE.icrs
+ 	 	 	deg	deg	deg	s	deg	deg	 	mJy/beam	deg	deg
+--------------	------	----	---------	---------	---------	-------------------	------------	------------	-----	---------	------------	------------
+J000000+603000	T25t18	 1.1	   0.0007	   0.0006	  43.8800	2017-11-18T21:42:31	000.00000000	+60.50000000	  183	  83.3880	032.46146990	+71.16908438
+

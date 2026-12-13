@@ -1,0 +1,51 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:52 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:52	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F269%2F61&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_22690061
+#Name: J/ApJS/269/61
+#Title: Multiply lensend quasar systems in the DESI Surveys (Dawes+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/269/61	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/269/61	    IVOID of underlying data collection
+#INFO	creator=Dawes C.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..269...61D	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/269/61	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22690061	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_269_61_table2:
+#Name: J/ApJS/269/61/table2
+#Title: New candidates
+#Column	Index	(I3)	[1/436] Index number	[ucd=meta.id]
+#Column	Name	(A21)	System name; RA & DE in decimal format	[ucd=meta.id;meta.main]
+#Column	Grade	(A1)	Human inspection grade ("A":highest confidence, "B", "C" or NULL for nonlens; see Section 4)	[ucd=stat.fit.param]
+#Column	zsp	(F8.5)	[0.36/3.6]? Quasar spectroscopic redshift from SDSS DR16	[ucd=src.redshift]
+#Column	f_zsp	(A1)	[*] * = redshift from SNIFS instead of SDSS DR16	[ucd=meta.code;src.redshift]
+#Column	zph	(F6.3)	[0.1/2.5]? Photometric redshift of putative lensing galaxy from Zhou+ (2021MNRAS.501.3309Z)	[ucd=src.redshift]
+#Column	e_zph	(F6.3)	[0.04/0.6]? Uncertainty in zph	[ucd=stat.error]
+#Column	gmag	(F5.2)	[17.6/24.3] Apparent g band AB magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F5.2)	[17.5/23] Apparent r band AB magnitude	[ucd=phot.mag;em.opt.R]
+#Column	zmag	(F5.2)	[17.2/22.6] Apparent z band AB magnitude	[ucd=phot.mag;em.opt.I]
+#Column	PXSig	(F5.2)	[0/3.4]? Parallax significance	[ucd=stat.fit.goodness]
+#Column	PMSig	(F5.2)	[0.05/7.8]? Proper motion significance	[ucd=stat.fit.goodness]
+#Column	Type	(A6)	Double or quad grouping	[ucd=src.class]
+#Column	Sep	(F5.2)	[0.3/5]? Average separation of image	[ucd=pos.angDistance;obs.image;stat.mean]
+#Column	_RA	(F9.5)	Positions from system names (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from system names (declination part)	[ucd=pos.eq.dec;meta.main]
+Index	Name	Grade	zsp	f_zsp	zph	e_zph	gmag	rmag	zmag	PXSig	PMSig	Type	Sep	_RA	_DE
+ 	 	 	 	 	 	 	mag	mag	mag	 	 	 	arcsec	deg	deg
+---	---------------------	-	--------	-	------	------	-----	-----	-----	-----	-----	------	-----	---------	---------
+  1	DESI-005.0970-41.7778	A	 1.58000	*	      	      	17.70	17.51	17.37	 2.29	 1.36	Double	 1.86	005.09700	-41.77780
+

@@ -1,0 +1,84 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:53 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:53	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F925%2F162&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_19250162
+#Name: J/ApJ/925/162
+#Title: VODKA: HST discovers double SDSS-Gaia quasars (Chen+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/apj/925/162	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/925/162	    IVOID of underlying data collection
+#INFO	creator=Chen Y.-C.	    First author or institution
+#INFO	cites=bibcode:2022ApJ...925..162C	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/925/162	    Dataset landing page
+#INFO	publication_date=2023-12-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_925_162_table2:
+#Name: J/ApJ/925/162/table2
+#Title: *Target properties and log of the HST observations
+#Column	Name	(A19)	Name of the source (JHHMMSS.ss+DDMMSS.s) (G1)	[ucd=meta.id;meta.main]
+#Column	f_Name	(A1)	[m] m: multiple sources in HST	[ucd=meta.code]
+#Column	z	(F6.3)	[0.1/3.1] Spectroscopic redshift (except flagged)	[ucd=src.redshift]
+#Column	f_z	(A1)	[d] d: photometric redshift	[ucd=meta.code]
+#Column	rmag	(F5.2)	[17.17/20.1]? SDSS r-band PSF magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Gmag1	(F5.2)	[16.3/21.1] Gaia G-band magnitude, first value	[ucd=phot.mag;em.opt]
+#Column	Gmag2	(F5.2)	[17.79/20.83]? Gaia G-band magnitude, second value	[ucd=phot.mag;em.opt]
+#Column	f_Gmag	(A1)	Flag on Gmag (1)	[ucd=meta.code]
+#Column	epsi1	(F6.3)	[0/14.3] Gaia astrometric_excess_noise, first value	[ucd=stat.fit.param]
+#Column	epsi2	(F6.3)	[0/12]? Gaia astrometric_excess_noise, second value	[ucd=stat.fit.param]
+#Column	f_epsi	(A1)	Flag on epsi (1)	[ucd=meta.code]
+#Column	Std1	(F5.1)	[12.6/225.1] Standard deviation of Gaia G-band flux, first value (2)	[ucd=stat.stdev]
+#Column	Std2	(F5.1)	[12.8/120.5]? Standard deviation of Gaia G-band flux, second value (2)	[ucd=stat.stdev]
+#Column	f_Std	(A1)	Flag on Std (1)	[ucd=meta.code]
+#Column	Date	(A10)	HST observation date (UT)	[ucd=time.epoch;obs]
+#Column	Exp1	(I4)	[40/1320] HST exposure time in F475W filter	[ucd=time.duration;obs.exposure;em.opt.B]
+#Column	Exp2	(I3)	[40/600] HST exposure time in F814W filter	[ucd=time.duration;obs.exposure;em.opt.I]
+#Column	Cat	(I1)	[1/6] Target category (G2)	[ucd=meta.code]
+#Column	Gaia	(I3)	Display data from Gaia DR2 (I/345) within 1"	[ucd=meta.ref.url]
+#Column	WISE	(I3)	Display data from WISE (II/311) within 1"	[ucd=meta.ref.url]
+#Column	PS1	(I3)	Display data from PS1 (II/349) within 1"	[ucd=meta.ref.url]
+#Column	DR16Q	(I3)	Display the SDSS-DR16 quasar cat. (VII/289) within 1"	[ucd=meta.ref.url]
+#Column	S15	(I3)	Display data from Secrest+ 2015, J/ApJS/221/12 within 1"	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from names (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from names (declination part)	[ucd=pos.eq.dec;meta.main]
+Name	f_Name	z	f_z	rmag	Gmag1	Gmag2	f_Gmag	epsi1	epsi2	f_epsi	Std1	Std2	f_Std	Date	Exp1	Exp2	Cat	Gaia	WISE	PS1	DR16Q	S15	_RA	_DE
+ 	 	 	 	mag	mag	mag	 	mas	mas	 	e/s	e/s	 	"Y:M:D"	s	s	 	 	 	 	 	 	deg	deg
+-------------------	-	------	-	-----	-----	-----	-	------	------	-	-----	-----	-	----------	----	---	-	---	---	---	---	---	---------	---------
+J000514.20+702249.2	m	 0.700	d	     	18.54	18.85	 	 3.522	 1.283	 	 72.1	 21.6	 	2020-01-24	 360	320	5	  2	  1	  1	  0	  1	001.30917	+70.38033
+
+#Table	J_ApJ_925_162_table3:
+#Name: J/ApJ/925/162/table3
+#Title: *Properties of the 45 HST targets with multiple cores
+#Column	Name	(A19)	Name of the source (JHHMMSS.ss+DDMMSS.s) (G1)	[ucd=meta.id;meta.main]
+#Column	z	(F6.3)	[0.1/3.1] Spectroscopic redshift (except flagged)	[ucd=src.redshift]
+#Column	f_z	(A1)	[d] d: photometric redshift	[ucd=meta.code]
+#Column	Sep	(F5.2)	[0.18/0.74]? Angular separation	[ucd=pos.angDistance]
+#Column	rp	(F4.1)	[1/6.2]? Projected physical separation based on the redshift, r_p_	[ucd=pos.angDistance]
+#Column	PA	(F5.1)	[1.9/333.3]? Position angle between the two brightest sources, east of north	[ucd=pos.posAng]
+#Column	F475W1	(F5.2)	[17.58/21.29] HST F475W ST magnitude, source 1	[ucd=phot.mag;em.opt.B]
+#Column	F475W2	(F5.2)	[18.58/23.87] HST F475W ST magnitude, source 2	[ucd=phot.mag;em.opt.B]
+#Column	F475W3	(F5.2)	[21.89/24.87]? HST F475W ST magnitude, source 3	[ucd=phot.mag;em.opt.B]
+#Column	F475W4	(F5.2)	[22.73]? HST F475W ST magnitude, source 4	[ucd=phot.mag;em.opt.B]
+#Column	F814W1	(F5.2)	[17.55/22.34] HST F814W ST magnitude, source 1	[ucd=phot.mag;em.opt.I]
+#Column	F814W2	(F5.2)	[18.86/22.44] HST F814W ST magnitude, source 2	[ucd=phot.mag;em.opt.I]
+#Column	F814W3	(F5.2)	[21.77/24]? HST F814W ST magnitude, source 3	[ucd=phot.mag;em.opt.I]
+#Column	F814W4	(F5.2)	[22.68]? HST F814W ST magnitude, source 4	[ucd=phot.mag;em.opt.I]
+#Column	Cat	(I1)	[1/6] Target category (G1)	[ucd=meta.code]
+#Column	Class	(a23)	Best-effort classification (1)	[ucd=src.class]
+#Column	f_Class	(A3)	Flag(s) on Class (2)	[ucd=meta.code]
+Name	z	f_z	Sep	rp	PA	F475W1	F475W2	F475W3	F475W4	F814W1	F814W2	F814W3	F814W4	Cat	Class	f_Class
+ 	 	 	arcsec	kpc	deg	mag	mag	mag	mag	mag	mag	mag	mag	 	 	
+-------------------	------	-	-----	----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-	-----------------------	---
+J000514.20+702249.2	 0.700	d	 0.58	 4.1	279.8	19.81	20.08	     	     	19.02	19.08	     	     	5	dual/lensed quasar     	
+

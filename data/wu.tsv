@@ -1,0 +1,61 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:58:01 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:58:01	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2Fother%2FRAA%2F23.B5006&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_1040002302
+#Name: J/other/RAA/23.B5006
+#Title: Catalog of QSO candidates with Gaia EDR3 (Wu+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/other/raa/23.b5006	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/other/raa/23.b5006	    IVOID of underlying data collection
+#INFO	creator=Wu Q.	    First author or institution
+#INFO	cites=bibcode:2023RAA....23b5006W	    Article or Data origin sources
+#INFO	journal=RAA	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/other/RAA/23.B5006	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/dx/cdkmfaag	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-02-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_other_RAA_23_B5006_qcc:
+#Name: J/other/RAA/23.B5006/qcc
+#Title: Quasar Candidates Catalog
+#Column	GaiaEDR3	(I19)	Unique Gaia EDR3 source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	WISE	(A19)	Unique AllWISE source identifier (WISE_id)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Right Ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F7.4)	Error of right ascension (ra_error)	[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F7.4)	Error of right declination (dec_error)	[ucd=stat.error;pos.eq.dec]
+#Column	plx	(F9.4)	Parallax of the source at J2016.0 (parallax)	[ucd=pos.parallax.trig]
+#Column	e_plx	(F10.4)	Error of parallax (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	PM	(F9.3)	Total proper motion (pm)	[ucd=pos.pm]
+#Column	pmRA	(F9.3)	Proper motion in right ascension direction (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F5.3)	Error of proper motion in right ascension direction (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F5.3)	Error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	pmRApmDEcor	(F7.4)	[-1/1] Correlation between pmRA and pmDE (pmra_pmdec_corr)	[ucd=pos.pm;pos.eq.ra]
+#Column	NgAL	(I4)	Number of good observations AL (ngood_AL)	[ucd=meta.number]
+#Column	Gmag	(F10.6)	? G-band mean magnitude (G_mag)	[ucd=phot.mag;em.opt]
+#Column	Solved	(I2)	[31/95] 31 for five-parameter solutions, 95 for six-parameter solutions (astrometric_params_solved)	[ucd=meta.code]
+#Column	W1-W2	(F11.8)	AllWISE W1-W2 colour (W1_mag-W2mag)	[ucd=phot.color;em.IR;em.IR]
+#Column	Class	(A3)	[A/B/RQC] A, B for quasar candidates in QCC-A and QCC-B, RQC for the reliable quasar candidates in QCC-B (Class)	[ucd=meta.code.class]
+#Column	Flag	(A3)	ABQ for abnormal astrometric quasar candidates (Flag)	[ucd=meta.code.error]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+GaiaEDR3	WISE	RA_ICRS	e_RA_ICRS	DE_ICRS	e_DE_ICRS	plx	e_plx	PM	pmRA	e_pmRA	pmDE	e_pmDE	pmRApmDEcor	NgAL	Gmag	Solved	W1-W2	Class	Flag	_RA.icrs	_DE.icrs
+ 	 	deg	mas	deg	mas	mas	mas	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	 	 	mag	 	mag	 	 	deg	deg
+-------------------	-------------------	---------------	-------	---------------	-------	---------	----------	---------	---------	-----	---------	-----	-------	----	----------	--	-----------	---	---	---------------	---------------
+2556240117967056000	J004421.68+062139.8	 11.09034808133	 0.6737	 +6.36108604879	 0.3133	   1.1159	    0.7387	    1.036	    0.940	1.117	   -0.436	0.792	 0.1448	 334	 20.253548	31	 1.07300000	  A	   	 11.09034387584	 +6.36108798461
+

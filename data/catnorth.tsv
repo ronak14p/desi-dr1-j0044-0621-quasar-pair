@@ -1,0 +1,77 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F271%2F54&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22710054
+#Name: J/ApJS/271/54
+#Title: CatNorth: improved GaiaDR3 quasar cat. with PS1 & WISE (Fu+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/271/54	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/271/54	    IVOID of underlying data collection
+#INFO	creator=Fu Y.	    First author or institution
+#INFO	cites=bibcode:2024ApJS..271...54F	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/271/54	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22710054	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_ApJS_271_54_table4:
+#Name: J/ApJS/271/54/table4
+#Title: The CatNorth quasar candidate catalog
+#Column	Gaia	(I19)	Gaia DR3 unique source identifier	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Gaia DR3 Right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Gaia DR3 Declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F5.1)	[-10/9.4] Gaia DR3 proper motion in RA direction	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F4.1)	[0/4] Uncertainty in pmRA	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F4.1)	[-9.2/9.6] Gaia DR3 proper motion in DE direction	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F4.1)	[0/4] Uncertainty in pmDE	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	pmCorr	(F5.2)	[-0.9/0.9] Correlation between pmra and pmdec	[ucd=stat.correlation]
+#Column	Bpmag	(F5.2)	[9.9/24]? Gaia DR3 integrated blue passband mean magnitude	[ucd=phot.mag;em.opt.B]
+#Column	Rpmag	(F5.2)	[9.4/24]? Gaia DR3 integrated Red passband mean magnitude	[ucd=phot.mag;em.opt.R]
+#Column	BP-RP	(F5.2)	[-4/4] Gaia DR3 (BP-RP) color	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	Excess	(F5.2)	[0.2/43.1]? Gaia DR3 BP/RP excess factor	[ucd=phot.flux;arith.ratio]
+#Column	PS1	(I18)	PS1 unique object identifier (objID)	[ucd=meta.id.cross]
+#Column	zmag	(F5.2)	[12.7/23]? Mean PSF AB magnitude from PS1 z-filter detections	[ucd=phot.mag;em.opt.I]
+#Column	CATWISE	(A18)	CatWISE2020 source identifier (objID)	[ucd=meta.id.cross]
+#Column	pmRACW	(F5.2)	[-2.1/2.5] CatWISE2020 proper motion in RA direction	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDECW	(F5.2)	[-5.3/3] CatWISE2020 proper motion in DE direction	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmRACW	(F5.2)	[0/0.4] Uncertainty in pmRACW	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	e_pmDECW	(F5.2)	[0/0.4] Uncertainty in pmDECW	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	snrw1pm	(F5.1)	[5/324] Flux S/N ratio in CatWISE2020 band-1; W1	[ucd=stat.snr]
+#Column	snrw2pm	(F6.1)	[3/1840] Flux S/N ratio in CatWISE2020 band-2; W2	[ucd=stat.snr]
+#Column	chi2pmRA	(F7.2)	[0/2783] Chi-square for pmRACW difference	[ucd=stat.fit.chi2]
+#Column	chi2pmDE	(F8.2)	[0/12790] Chi-square for pmDECW difference	[ucd=stat.fit.chi2]
+#Column	CExcess	(F5.2)	[-0.9/42] Corrected Excess factor	[ucd=arith.factor]
+#Column	fpm0	(F7.3)	[0/523] Probability density of zero proper motion	[ucd=stat.fit.goodness]
+#Column	logfpm0	(F6.3)	[-4/99] Logarithm of fpm0	[ucd=stat.fit.goodness]
+#Column	pQSO	(F6.3)	[0.3/1] Mean probability of object being a quasar	[ucd=stat.fit.goodness]
+#Column	zGaia	(F6.3)	[0/6.2] Redshift estimate from Gaia DR3 QSO candidate table	[ucd=src.redshift;pos.heliocentric]
+#Column	zxgb	(F6.3)	[0/5] Photometric redshift predicted with XGBoost	[ucd=src.redshift.phot]
+#Column	ztab	(F6.3)	[0/10] Photometric redshift predicted with TabNet	[ucd=src.redshift.phot]
+#Column	zftt	(F6.3)	[0/6] Photometric redshift predicted with FT-Transformer	[ucd=src.redshift.phot]
+#Column	zph	(F6.3)	[0.09/5.1] Ensemble photometric redshift (2)	[ucd=src.redshift]
+#Column	zxp-nn	(F6.3)	[0/5] Spectral redshift predicted with RegNet using Gaia low-res spectroscopy	[ucd=src.redshift;pos.heliocentric]
+#Column	Good	(A5)	Indicator of PS1 photometry availability (3)	[ucd=meta.code.qual]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA.icrs	(F10.6)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F10.6)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+Gaia	RA_ICRS	DE_ICRS	pmRA	e_pmRA	pmDE	e_pmDE	pmCorr	Bpmag	Rpmag	BP-RP	Excess	PS1	zmag	CATWISE	pmRACW	pmDECW	e_pmRACW	e_pmDECW	snrw1pm	snrw2pm	chi2pmRA	chi2pmDE	CExcess	fpm0	logfpm0	pQSO	zGaia	zxgb	ztab	zftt	zph	zxp-nn	Good	Simbad	_RA.icrs	_DE.icrs
+ 	deg	deg	mas/yr	mas/yr	mas/yr	mas/yr	 	mag	mag	mag	 	 	mag	 	arcsec/yr	arcsec/yr	arcsec/yr	arcsec/yr	 	 	 	 	 	 	[-]	 	 	 	 	 	 	 	 	 	deg	deg
+-------------------	----------	----------	-----	----	----	----	-----	-----	-----	-----	-----	------------------	-----	------------------	-----	-----	-----	-----	-----	------	-------	--------	-----	-------	------	------	------	------	------	------	------	------	-----	------	----------	----------
+2556240117967056000	011.090348	+06.361086	  0.9	 1.1	-0.4	 0.8	 0.10	20.37	19.57	 0.80	 1.44	115630110902413822	20.08	0106p060_b0-004542	 0.01	 0.02	 0.02	 0.02	 43.2	  44.7	   9.51	    0.77	 0.24	  0.101	-0.995	 1.000	 0.165	 0.949	 1.089	 1.086	 1.041	 0.000	true 	Simbad	011.090344	+06.361088
+2556240117966832896	011.092599	+06.364408	  0.8	 0.8	 0.5	 0.7	 0.20	20.62	19.78	 0.84	 1.29	115630110925347798	20.06	0106p060_b0-005440	-0.02	 0.02	 0.02	 0.02	 29.2	  33.3	   0.68	    0.31	 0.09	  0.148	-0.831	 1.000	 1.769	 1.165	 1.179	 1.208	 1.184	 0.000	true 	Simbad	011.092596	+06.364406
+

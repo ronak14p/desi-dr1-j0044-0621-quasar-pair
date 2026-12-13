@@ -1,0 +1,52 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:54 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:54	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F719%2F1672&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_17191672
+#Name: J/ApJ/719/1672
+#Title: SDSS binary quasars at high redshift. I. (Hennawi+, 2010)
+#INFO	ivoid=ivo://cds.vizier/j/apj/719/1672	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/719/1672	    IVOID of underlying data collection
+#INFO	creator=Hennawi J.F.	    First author or institution
+#INFO	cites=bibcode:2010ApJ...719.1672H	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/719/1672	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.17191672	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_719_1672_table3:
+#Name: J/ApJ/719/1672/table3
+#Title: High-redshift binary quasars in the SDSS imaging footprint
+#Column	[HMS2010]	(A16)	Brighter quasar designation (SDSS JHHMM+DDMMA or PSS JHHMM+DDMMA) (1)	[ucd=meta.id;phys.atmol.configuration]
+#Column	RAJ2000	(A12)	Hour of right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)	Degree of declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	umag	(F5.2)	? SDSS u-band magnitude (3)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F5.2)	? SDSS g-band magnitude (3)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F5.2)	? SDSS r-band magnitude (3)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F5.2)	? SDSS i-band magnitude (3)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F5.2)	? SDSS z-band magnitude (3)	[ucd=phot.mag;em.opt.I]
+#Column	z	(F6.3)	Redshift	[ucd=src.redshift]
+#Column	e_z	(I4)	Estimation of the redshift uncertainty	[ucd=stat.error;src.redshift]
+#Column	DelV	(I4)	? Velocity difference {Delta}V between the two members of a pair (primary only)	[ucd=phys.veloc;arith.diff]
+#Column	DelT	(F4.1)	? Angular separation {Delta}{theta}	[ucd=pos.angDistance]
+#Column	RT	(I3)	? Transverse proper separation	[ucd=pos.distance]
+#Column	SDSS	(f)	SDSS-DR7 IAU name	[ucd=meta.id]
+#Column	DR7	(A3)	Cross-match with the SDSS-DR7 photometric catalog within 1"	[ucd=meta.ref.url]
+#Column	Sloan	(a5)	Display the SDSS online data for this quasar	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref]
+[HMS2010]	RAJ2000	DEJ2000	umag	gmag	rmag	imag	zmag	z	e_z	DelV	DelT	RT	SDSS	DR7	Sloan	Simbad
+ 	"h:m:s"	"d:m:s"	mag	mag	mag	mag	mag	 	km/s	km/s	arcsec	kpc	 	 	 	
+----------------	------------	------------	-----	-----	-----	-----	-----	------	----	----	----	---	------------------------	---	-----	------
+SDSS J0004-0844A	00 04 50.674	-08 44 49.48	21.89	20.75	20.56	20.57	20.67	 2.998	1450	 650	 4.4	 35	SDSS J000450.67-084449.4	DR7	Sloan	Simbad
+

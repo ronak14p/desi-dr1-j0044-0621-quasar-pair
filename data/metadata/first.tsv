@@ -1,0 +1,51 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:49 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:49	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VIII%2F92&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_8092
+#Name: VIII/92
+#Title: The FIRST Survey Catalog, Version 2014Dec17 (Helfand+ 2015)
+#INFO	ivoid=ivo://cds.vizier/viii/92	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/viii/92	    IVOID of underlying data collection
+#INFO	creator=Helfand D.J.	    First author or institution
+#INFO	cites=bibcode:2015ApJ...801...26H	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VIII/92	    Dataset landing page
+#INFO	publication_date=2018-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VIII_92_first14:
+#Name: VIII/92/first14
+#Title: The FIRST survey catalog, 14Dec17 Version
+#Column	FIRST	(A16)	FIRST Source designation (1)	[ucd=meta.id;meta.main]
+#Column	FITS	(A4)	Get a fully WCS-qualified FITS image of the target	[ucd=meta.ref.url]
+#Column	RAJ2000	(A12)	Right Ascension J2000 (2)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)	Declination J2000 (2)	[ucd=pos.eq.dec;meta.main]
+#Column	p(S)	(F6.3)	[0,1] Probability of being a side lobe (3)	[ucd=stat.fit.goodness]
+#Column	Fpeak	(F8.2)	Peak flux density at 1.4GHz (4)	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	Fint	(F9.2)	Integrated flux density at 1.4GHz (4)	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	Rms	(F6.3)	Local noise estimate (5)	[ucd=stat.stdev;instr.det.noise]
+#Column	Maj	(F6.2)	Major axis (FWHM) (6)	[ucd=phys.angSize]
+#Column	Min	(F6.2)	Minor axis (FWHM) (6)	[ucd=phys.angSize]
+#Column	PA	(F5.1)	[0/180] Position angle (6)	[ucd=pos.posAng]
+#Column	N1	(I2)	[0/10]? Number of SDSS-DR10 counterparts (9)	[ucd=obs.image]
+#Column	c1	(A1)	[sg-] SDSS class: s=star, g=galaxy	[ucd=src.class.starGalaxy]
+#Column	N2	(I2)	Number of 2MASS counterparts (10)	[ucd=obs.image]
+#Column	Ep	(F8.3)	Mean epoch of the FIRST flux density (11)	[ucd=time.epoch]
+#Column	Ep(JD)	(F9.1)	Mean epoch in Julian Day (11)	[ucd=time.epoch]
+#Column	s_Ep(JD)	(F8.3)	Epoch rms (11)	[ucd=time.epoch]
+FIRST	FITS	RAJ2000	DEJ2000	p(S)	Fpeak	Fint	Rms	Maj	Min	PA	N1	c1	N2	Ep	Ep(JD)	s_Ep(JD)
+ 	 	"h:m:s"	"d:m:s"	 	mJy	mJy	mJy	arcsec	arcsec	deg	 	 	 	yr	d	d
+----------------	----	------------	------------	------	--------	---------	------	------	------	-----	--	-	--	--------	---------	--------
+J072734.2+644059	FITS	07 27 34.289	+64 40 59.80	 0.197	    1.00	     1.12	 0.139	  2.13	  1.58	  0.2	  	 	 1	2002.687	2452526.1	   0.002
+

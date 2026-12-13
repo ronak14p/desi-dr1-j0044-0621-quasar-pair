@@ -1,0 +1,80 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:55 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:55	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F678%2F635&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_16780635
+#Name: J/ApJ/678/635
+#Title: Spectroscopy of quasar binary candidates (Myers+, 2008)
+#INFO	ivoid=ivo://cds.vizier/j/apj/678/635	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/678/635	    IVOID of underlying data collection
+#INFO	creator=Myers A.D.	    First author or institution
+#INFO	cites=bibcode:2008ApJ...678..635M	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/678/635	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.16780635	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-06-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_678_635_binQSO:
+#Name: J/ApJ/678/635/binQSO
+#Title: DR4 KDE binary quasars
+#Column	P	(A1)	Simbad column added by the CDS	[ucd=meta.code]
+#Column	SDSS	(A19)	SDSS designation (JHHMMSS.ss+DDMMSS.s or JHHMM+DDMMA)	[ucd=meta.id;meta.main]
+#Column	gmag	(F5.2)	g-band magnitude not corrected for Galactic extinction	[ucd=phot.mag;em.opt.B]
+#Column	zlow	(F5.2)	Lowest extent of photometric redshift range	[ucd=src.redshift.phot]
+#Column	zpeak	(F6.3)	Peak of photometric redshift range	[ucd=src.redshift.phot]
+#Column	zhigh	(F5.2)	Highest extent of photometric redshift range	[ucd=src.redshift.phot]
+#Column	pr(z)	(F6.3)	probability of the true redshift lying in this range	[ucd=stat.fit.goodness]
+#Column	zSDSS	(F6.3)	? SDSS spectroscopic redshift (1)	[ucd=src.redshift]
+#Column	n_z	(A1)	[*NFPO] Note on z (2)	[ucd=meta.note]
+#Column	z	(F6.3)	? Spectroscopic redshift from KPNO data (1)	[ucd=src.redshift]
+#Column	u_z	(A1)	[D?] when redshift is based on a single emission line (3)	[ucd=meta.code.error;src.redshift]
+#Column	chi2	(F6.1)	{chi}^2^ color: each pair's color similarity statistic (4)	[ucd=stat.fit.chi2]
+#Column	f_Dphi	(A1)	[*] Possible lens (5)	[ucd=meta.code]
+#Column	Dphi	(F5.2)	Angular pair separation	[ucd=pos.angDistance]
+#Column	SimbadName	(A24)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	Sloan	(a5)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+#Column	DR7	(A3)	Display the details of the photometry in SDSS-DR7 (Cat. II/294)	[ucd=meta.ref.url]
+#Column	RAJ2000	(A12)	Hour of right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)	Degree of declination (J2000)	[ucd=pos.eq.dec;meta.main]
+P	SDSS	gmag	zlow	zpeak	zhigh	pr(z)	zSDSS	n_z	z	u_z	chi2	f_Dphi	Dphi	SimbadName	Sloan	DR7	RAJ2000	DEJ2000
+ 	 	mag	 	 	 	 	 	 	 	 	 	 	arcsec	 	 	 	"h:m:s"	"d:m:s"
+-	-------------------	-----	-----	------	-----	------	------	-	------	-	------	-	-----	------------------------	-----	---	------------	------------
+1	J093014.81+420038.7	19.71	 1.15	 1.425	 1.50	 0.930	      	 	 0.544	?	  36.2	 	 5.50	SDSS J093014.81+420038.6	Sloan	DR7	09 30 14.816	+42 00 38.71
+
+#Table	J_ApJ_678_635_table5:
+#Name: J/ApJ/678/635/table5
+#Title: Previously identified DR4 KDE binary quasar candidates with 3"<={Delta}{theta}<6"
+#Column	oc	(A2)	Object categories (1)	[ucd=src.class]
+#Column	SDSS	(a19)	SDSS designation (JHHMMSS.ss+DDMMSS.s or JHHMM+DDMMA) (2)	[ucd=meta.id;meta.main]
+#Column	gmag	(F5.2)	g-band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	zlow	(F5.2)	Lowest extent of photometric redshift range	[ucd=src.redshift.phot]
+#Column	zpeak	(F6.3)	Peak of photometric redshift range	[ucd=src.redshift.phot]
+#Column	zhigh	(F5.2)	Highest extent of photometric redshift range	[ucd=src.redshift.phot]
+#Column	pr(z)	(F6.3)	probability of the true redshift lying in this range	[ucd=stat.fit.goodness]
+#Column	Rem	(A1)	[*mchf] Remark on object (3)	[ucd=meta.note]
+#Column	z	(F6.3)	? Redshift from litterature	[ucd=src.redshift]
+#Column	f_z	(A1)	[SIDio] Flag on redshifts (4)	[ucd=meta.code]
+#Column	chi2	(F5.1)	{chi}^2^ color: each pair's color similarity statistic (5)	[ucd=stat.fit.chi2]
+#Column	Dphi	(F5.2)	Angular pair separation	[ucd=pos.angDistance]
+#Column	SimbadName	(A24)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	Sloan	(a5)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+#Column	DR7	(A3)	Display the details of the photometry in SDSS-DR7 (Cat. II/294)	[ucd=meta.ref.url]
+#Column	NED	(A3)	Simbad column added by the CDS	[ucd=]
+#Column	RAJ2000	(A12)	Hour of right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)	Degree of declination (J2000)	[ucd=pos.eq.dec;meta.main]
+oc	SDSS	gmag	zlow	zpeak	zhigh	pr(z)	Rem	z	f_z	chi2	Dphi	SimbadName	Sloan	DR7	NED	RAJ2000	DEJ2000
+ 	 	mag	 	 	 	 	 	 	 	 	arcsec	 	 	 	 	"h:m:s"	"d:m:s"
+--	-------------------	-----	-----	------	-----	------	-	------	-	-----	-----	------------------------	-----	---	---	------------	------------
+PP	J024907.77+003917.1	19.36	 2.00	 2.175	 2.25	 0.480	 	 2.164	 	 36.7	 4.90	SDSS J024907.77+003917.1	Sloan	DR7	NED	02 49 07.778	+00 39 17.12
+

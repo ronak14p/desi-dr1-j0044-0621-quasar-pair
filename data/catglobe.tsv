@@ -1,0 +1,81 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:59 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F54&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22790054
+#Name: J/ApJS/279/54
+#Title: The CatSouth and CatGlobe QSO candidate catalogs (Fu+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/279/54	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/279/54	    IVOID of underlying data collection
+#INFO	creator=Fu Y.	    First author or institution
+#INFO	cites=bibcode:2025ApJS..279...54F	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/279/54	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8q-1p	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_ApJS_279_54_table4:
+#Name: J/ApJS/279/54/table4
+#Title: CatGlobe quasar candidate catalog
+#Column	GaiaDR3	(I19)	Gaia DR3 unique source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F9.5)	Gaia DR3 Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	[-90/90] Gaia DR3 Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	GLON	(E11.4)	Galactic longitude (l)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F12.8)	[-90/90] Galactic latitude (b)	[ucd=pos.galactic.lat]
+#Column	plx	(F7.3)	[-11.7/14]? Parallax (parallax)	[ucd=pos.parallax.trig]
+#Column	e_plx	(F6.3)	[0.013/4.8]? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F7.3)	[-10.02/9.5]? Proper motion in right ascension direction (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	[0.01/3.4]? Standard error of pmra (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F6.3)	[-9.9/9.6]? Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.013/3.4]? Standard error of pmdec (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	pmRApmDEcor	(F6.3)	[-0.93/0.93]? Correlation between pmra and pmdec (pmra-pmdec-corr)	[ucd=stat.correlation;pos.pm]
+#Column	BPmag	(F7.4)	[9.9/24]? Integrated BP mean AB magnitude (phot-bp-mean-mag)	[ucd=phot.mag;em.opt.B]
+#Column	Gmag	(F7.4)	[10.3/21.9]? G-band mean AB magnitude (phot-g-mean-mag)	[ucd=phot.mag;em.opt]
+#Column	RPmag	(F7.4)	[9.4/23.6]? Integrated RP mean AB magnitude (phot-rp-mean-mag)	[ucd=phot.mag;em.opt.R]
+#Column	BP-RP	(E10.3)	[-4/4.3]? BP-RP color (bp-rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	E(BP/RP)	(F7.4)	[0.29/43.05]? BP/RP excess factor (phot-bp-rp-excess-factor)	[ucd=arith.factor;phot.flux;em.opt]
+#Column	CatWISE	(A18)	CatWISE2020 source id (catwise_id)	[ucd=meta.id.cross]
+#Column	RACdeg	(E11.4)	CatWISE2020 Right Ascension (ICRS) (ra_cat)	[ucd=pos.eq.ra]
+#Column	DECdeg	(D12.5)	CatWISE2020 Declination (ICRS) (dec_cat)	[ucd=pos.eq.dec]
+#Column	snrw1pm	(F5.1)	[0.1/323.5]? Flux S/N ratio in band-1 (W1) (snrw1pm)	[ucd=stat.snr]
+#Column	snrw2pm	(F6.1)	[0/1839.3]? Flux S/N ratio in band-2 (W2) (snrw2pm)	[ucd=stat.snr]
+#Column	W1mag	(F6.3)	[7.2/21.04] WPRO magnitude in band-1 (Vega) (w1mpro_pm)	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	[0.003/0.6]? Uncertainty in W1mag (e_w1mpropm)	[ucd=stat.error;phot.mag;em.IR.3-4um]
+#Column	W2mag	(F6.3)	[6/20.9] WPRO magnitude in band-2 (Vega) (w2mpro_pm)	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	[0.001/0.6]? Uncertainty in W2mag (e_w2mpropm)	[ucd=stat.error;phot.mag;em.IR.4-8um]
+#Column	E(BP/RP)c	(E9.2)	[-0.9/41.7]? Corrected E(BP/RP) (phot-bp-rp-excess-factor-c)	[ucd=arith.factor;phot.flux;em.opt]
+#Column	logfpm0	(F6.3)	[-4/99] Logarithm probability density of zero proper motion (log-fpm0)	[ucd=stat.probability]
+#Column	pGal	(F6.3)	[0/0.5] XGBoost probability of the object being a galaxy (p-gal)	[ucd=stat.probability]
+#Column	pQSO	(F6.3)	[0.3/1] XGBoost probability of the object being a quasar (p-qso)	[ucd=stat.probability]
+#Column	pStar	(F6.3)	[0/0.5] XGBoost probability of the object being a star (p-star)	[ucd=stat.probability]
+#Column	zGaia	(F8.4)	[-99.99/6.2]? Redshift estimate from Gaia DR3 QSO candidate table (z-gaia)	[ucd=src.redshift.phot]
+#Column	zphXGB	(E10.3)	[-0.12/5] Photometric redshift predicted with XGBoost (z-ph-xgb)	[ucd=src.redshift.phot]
+#Column	zphTabN	(E10.3)	[-0.33/10] Photometric redshift predicted with TabNet (zph-tab)	[ucd=src.redshift.phot]
+#Column	zphFTT	(F7.4)	[0/5.65] Photometric redshift predicted with FT-Transformer (zph-ftt)	[ucd=src.redshift.phot]
+#Column	zph	(F7.4)	[0.02/5.1] Ensemble photometric redshift (mean of zph-xgb, zph-tab, and zph-ftt) (zph)	[ucd=src.redshift.phot]
+#Column	zxp-nn	(E10.3)	[0.0009/4.8]? Spectral redshift predicted with RegNet using Gaia low-res spectroscopy (z-xp-nn)	[ucd=src.redshift]
+#Column	North	(I3)	Display data from the CatNorth (Fu+ 2024, J/ApJS/271/54) if any	[ucd=meta.ref.url]
+#Column	South	(I3)	Display data from the CatSouth (link to Table 3) if any	[ucd=meta.ref.url]
+#Column	_RA.icrs	(F9.5)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F10.6)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+GaiaDR3	RA_ICRS	DE_ICRS	GLON	GLAT	plx	e_plx	pmRA	e_pmRA	pmDE	e_pmDE	pmRApmDEcor	BPmag	Gmag	RPmag	BP-RP	E(BP/RP)	CatWISE	RACdeg	DECdeg	snrw1pm	snrw2pm	W1mag	e_W1mag	W2mag	e_W2mag	E(BP/RP)c	logfpm0	pGal	pQSO	pStar	zGaia	zphXGB	zphTabN	zphFTT	zph	zxp-nn	North	South	_RA.icrs	_DE.icrs
+ 	deg	deg	deg	deg	mas	mas	mas/yr	mas/yr	mas/yr	mas/yr	 	mag	mag	mag	mag	 	 	deg	deg	 	 	mag	mag	mag	mag	 	[-]	 	 	 	 	 	 	 	 	 	 	 	deg	deg
+-------------------	---------	----------	-----------	------------	-------	------	-------	------	------	------	------	-------	-------	-------	----------	-------	------------------	-----------	------------	-----	------	------	------	------	------	---------	------	------	------	------	--------	----------	----------	-------	-------	----------	---	---	---------	----------
+2556240117967056000	011.09035	+06.361086	 1.1975e+02	-56.46691000	  1.116	 0.739	  0.940	 1.117	-0.436	 0.792	 0.145	20.3724	20.2535	19.5713	 8.011e-01	 1.4391	0106p060_b0-004542	 1.1090e+01	 6.36110e+00	 43.2	  44.7	15.865	 0.025	14.747	 0.024	 2.39e-01	-0.995	 0.000	 1.000	 0.000	  0.1654	 9.490e-01	 1.089e+00	 1.0863	 1.0414	          	  1	  0	011.09034	+06.361088
+2556240117966832896	011.09260	+06.364407	 1.1975e+02	-56.46370300	 -0.694	 0.670	  0.807	 0.787	 0.536	 0.707	 0.206	20.6217	20.3647	19.7789	 8.428e-01	 1.2943	0106p060_b0-005440	 1.1093e+01	 6.36443e+00	 29.2	  33.3	16.124	 0.037	14.904	 0.033	 9.12e-02	-0.831	 0.000	 1.000	 0.000	  1.7688	 1.165e+00	 1.179e+00	 1.2083	 1.1839	          	  1	  0	011.09260	+06.364405
+

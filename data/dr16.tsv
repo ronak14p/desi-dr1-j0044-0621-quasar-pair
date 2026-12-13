@@ -1,0 +1,100 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:43:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:43:58	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F289&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_7289
+#Name: VII/289
+#Title: SDSS quasar catalog, sixteenth data release (DR16Q) (Lyke+, 2020)
+#INFO	ivoid=ivo://cds.vizier/vii/289	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/289	    IVOID of underlying data collection
+#INFO	creator=Lyke B.W.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..250....8L	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/289	    Dataset landing page
+#INFO	publication_date=2021-03-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_289_dr16q:
+#Name: VII/289/dr16q
+#Title: The SDSS quasar-only catalog from DR16 (DR16Q)
+#Column	SDSS	(A18)	SDSS-DR16 designation (HHMMSS.ss+DDMMSS.s; J2000) (SDSS_NAME)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-17.53/84.44] Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Plate	(I5)	Spectroscopic plate number (G1)	[ucd=obs.field]
+#Column	MJD	(I5)	[51608/58543] Spectroscopic Modified Julian Date (G1)	[ucd=time.epoch]
+#Column	Fiber	(I4)	Spectroscopic fiber number (FIBERID) (G1)	[ucd=meta.number;pos.parallax.spect]
+#Column	Class	(I2)	[0/50]? Object classification from visual inspection (CLASS_PERSON) (2)	[ucd=meta.code.class;src.class]
+#Column	QSO	(I1)	[1/2] Flag indicating quasars included in final catalog (1=QSO; 2=questionable -- see Section 3.6) (IS_QSO_FINAL)	[ucd=meta.code]
+#Column	z	(F11.6)	[-0.0027/7.03]? Best available redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	r_z	(a9)	Source for redshift z (SOURCE_Z) (3)	[ucd=meta.ref;pos.frame]
+#Column	umag	(F10.4)	[14.2/31]? PSF (AB) magnitude in u band (not corrected for Galactic extinction) (PSFMAGu)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F10.4)	[14.3/26.4]? PSF (AB) magnitude in g band (not corrected for Galactic extinction) (PSFMAGg)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F10.4)	[14.4/26.6]? PSF (AB) magnitude in r band (not corrected for Galactic extinction) (PSFMAGr)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F10.4)	[14/30]? PSF (AB) magnitude in i band (not corrected for Galactic extinction) (PSFMAGi)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F10.4)	[14.3/24.5]? PSF (AB) magnitude in z band (not corrected for Galactic extinction) (PSFMAGz)	[ucd=src.redshift;pos.heliocentric]
+#Column	e_umag	(D12.5)	[0.007/2.7e+6]? umag uncertainty (PSFMAGERRu)	[ucd=stat.error;phot.mag]
+#Column	e_gmag	(D12.5)	[0.007/38]? gmag uncertainty (PSFMAGERRg)	[ucd=stat.error;phot.mag]
+#Column	e_rmag	(D12.5)	[0.005/26]? rmag uncertainty (PSFMAGERRr)	[ucd=stat.error;phot.mag]
+#Column	e_imag	(D12.5)	[0.006/2.4e+6]? imag uncertainty (PSFMAGERRi)	[ucd=stat.error;phot.mag]
+#Column	e_zmag	(D12.5)	[0.008/114]? zmag uncertainty (PSFMAGERRz)	[ucd=stat.error;phot.mag]
+#Column	Extu	(F12.6)	[0.009/3.8]? Galactic extinction in the u-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONu)	[ucd=phys.absorption]
+#Column	Extg	(F12.6)	[0.007/2.8]? Galactic extinction in the g-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONg)	[ucd=phys.absorption]
+#Column	Extr	(F12.6)	[0.005/2.1]? Galactic extinction in the r-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONr)	[ucd=phys.absorption]
+#Column	Exti	(F12.6)	[0.003/1.6]? Galactic extinction in the i-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONi)	[ucd=phys.absorption]
+#Column	Extz	(F12.6)	[0.002/1.1]? Galactic extinction in the z-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONz)	[ucd=phys.absorption]
+#Column	FFUV	(F9.4)	[-1.4/1318] FUV flux for GALEX in nMgy (FUV)	[ucd=phot.flux;em.UV]
+#Column	FNUV	(F9.4)	[-1.3/1235] NUV flux for GALEX in nMgy (NUV)	[ucd=phot.flux;em.UV]
+#Column	FY	(D12.5)	[-5e-30/1.2e-29]? Y-band flux density from UKIDSS (YFLUX)	[ucd=phot.flux.density;em.IR]
+#Column	FJ	(D12.5)	? J-band flux density from UKIDSS (JFLUX)	[ucd=phot.flux.density;em.IR.J]
+#Column	FH	(D12.5)	? H-band flux density from UKIDSS (HFLUX)	[ucd=phot.flux.density;em.IR.H]
+#Column	FK	(D12.5)	? K-band flux density from UKIDSS (KFLUX)	[ucd=phot.mag;em.IR.K]
+#Column	FW1	(D12.5)	[-84770/197356] WISE flux in the W1 band (3.4um; Vega, nanomaggies) (W1_FLUX) (5)	[ucd=phot.mag;em.IR.3-4um]
+#Column	fracW1	(F9.6)	[-1/1] Fraction of source in profile-weighted fit (W1_SRC_FRAC)	[ucd=stat.fit.omc]
+#Column	FW2	(D12.5)	[-127664/527681] WISE flux in the W2 band (4.6um; Vega, nanomaggies) (W2_FLUX)	[ucd=phot.mag;em.IR.4-8um]
+#Column	fracW2	(F9.6)	[-1/1] Fraction of source in the profile-weighted fit (W2_SRC_FRAC)	[ucd=stat.fit.omc]
+#Column	2RXS	(A16)	2nd ROSAT identifier ( 2RXS_ID)	[ucd=meta.id.cross]
+#Column	Gaia	(I19)	? Gaia DR2 identifier (GAIA_DESIGNATION)	[ucd=meta.id.cross]
+#Column	Sp	(A2)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+SDSS	RAJ2000	DEJ2000	Plate	MJD	Fiber	Class	QSO	z	r_z	umag	gmag	rmag	imag	zmag	e_umag	e_gmag	e_rmag	e_imag	e_zmag	Extu	Extg	Extr	Exti	Extz	FFUV	FNUV	FY	FJ	FH	FK	FW1	fracW1	FW2	fracW2	2RXS	Gaia	Sp	Simbad
+ 	deg	deg	 	 	 	 	 	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	3.63uJy	3.63uJy	W/m2/Hz	W/m2/Hz	W/m2/Hz	W/m2/Hz	309.05nJy	 	167.66nJy	 	 	 	 	
+------------------	----------	----------	-----	-----	----	--	-	-----------	---------	----------	----------	----------	----------	----------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	---------	---------	------------	------------	------------	------------	------------	---------	------------	---------	----------------	-------------------	--	------
+004420.78+062143.7	011.086607	+06.362163	 8750	58401	 820	 0	1	   0.803531	PIPE     	   21.8623	   21.7021	   21.5634	   21.4666	   20.9488	 1.55064e-01	 6.08868e-02	 5.99711e-02	 7.89450e-02	 1.92434e-01	    0.161389	    0.125754	    0.086996	    0.064647	    0.048086	   0.5873	   1.1241	 1.25513e-31	 2.95490e-31	 3.13449e-31	 4.58337e-31	 2.52574e+02	 0.879473	 4.49317e+02	 0.889164	                	                   	Sp	Simbad
+004421.68+062139.9	011.090350	+06.361088	 4419	55867	 916	 3	1	   1.047000	VI       	   20.9063	   20.5882	   20.1481	   20.0736	   19.8321	 7.26106e-02	 3.30760e-02	 2.14732e-02	 2.95866e-02	 7.67095e-02	    0.162924	    0.126949	    0.087823	    0.065262	    0.048543	  -0.2485	   1.6102	 3.44945e-31	 4.35674e-31	 5.41213e-31	 7.67939e-31	 5.24359e+02	 0.908718	 1.42110e+03	 0.919149	                	2556240117967056000	Sp	Simbad
+
+
+#Table	VII_289_superset:
+#Name: VII/289/superset
+#Title: The "superset" of all SDSS-IV/eBOSS objects targeted as quasars
+#Column	DR16Q	(I3)	Source is included in SDSS quasar-only catalog	[ucd=meta.ref.url]
+#Column	SDSS	(A18)	SDSS-DR16 designation (HHMMSS.ss+DDMMSS.s; J2000) (SDSS_NAME)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-17.53/84.44] Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Plate	(I5)	Spectroscopic plate number (G1)	[ucd=obs.field]
+#Column	MJD	(I5)	[51608/58543] Spectroscopic Modified Julian Date (G1)	[ucd=time.epoch]
+#Column	Fiber	(I4)	Spectroscopic fiber number (FIBERID) (G1)	[ucd=meta.note]
+#Column	Class	(I2)	[0/50]? Object classification from visual inspection (CLASS_PERSON) (2)	[ucd=meta.code.class;src.class]
+#Column	QSO	(I2)	Flag indicating quasars included in final catalog (1=QSO; 2=questionable -- see Section 3.6) (IS_QSO_FINAL)	[ucd=meta.code]
+#Column	z	(F11.6)	[-0.012/7.06]? Best available redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	r_z	(a9)	Source for redshift z (SOURCE_Z) (3)	[ucd=meta.ref;pos.frame]
+#Column	Sp	(A2)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+DR16Q	SDSS	RAJ2000	DEJ2000	Plate	MJD	Fiber	Class	QSO	z	r_z	Sp
+ 	 	deg	deg	 	 	 	 	 	 	 	
+---	------------------	----------	----------	-----	-----	----	--	--	-----------	---------	--
+  1	004420.78+062143.7	011.086607	+06.362163	 8750	58401	 820	 0	 1	   0.803531	PIPE     	Sp
+  1	004420.78+062143.7	011.086607	+06.362163	11054	58424	 452	 0	 1	   0.802677	PIPE     	Sp
+  1	004421.68+062139.9	011.090350	+06.361088	 4419	55867	 916	 3	 1	   1.047000	VI       	Sp
+

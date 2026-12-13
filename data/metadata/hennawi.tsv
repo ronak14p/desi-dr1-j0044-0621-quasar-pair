@@ -1,0 +1,48 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:51 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:51	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F131%2F1&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51310001
+#Name: J/AJ/131/1
+#Title: Binary quasars in the SDSS (Hennawi+, 2006)
+#INFO	ivoid=ivo://cds.vizier/j/aj/131/1	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/131/1	    IVOID of underlying data collection
+#INFO	creator=Hennawi J.F.	    First author or institution
+#INFO	cites=bibcode:2006AJ....131....1H	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/131/1	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51310001	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-06-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_131_1_binqso:
+#Name: J/AJ/131/1/binqso
+#Title: Binary or projected pairs of  qyasars, or quasar-star pairs
+#Column	n_Name1	(A1)	Simbad column added by the CDS	[ucd=meta.id;meta.dataset]
+#Column	Name1	(a15)	Quasar A name (1)	[ucd=meta.id;meta.main]
+#Column	z1	(F6.3)	Quasar A redshift	[ucd=src.redshift]
+#Column	z2	(F6.3)	? Quasar B redshift	[ucd=src.redshift]
+#Column	dV	(I5)	? Velocity of quasar B relative to A	[ucd=phys.veloc;arith.diff]
+#Column	r	(F5.1)	? Transverse proper separation in h^-1^kpc	[ucd=pos.pm]
+#Column	chi2	(F6.1)	Color similarity statistic value	[ucd=stat.fit.chi2]
+#Column	RA1	(A11)	Hour of Quasar A Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DE1	(A11)	Degree of Quasar A Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	rmag1	(F5.2)	The Quasar A SDSS r band PSF magnitude (2)	[ucd=phot.mag;em.opt.R]
+#Column	rmag2	(F5.2)	The Quasar B SDSS r band PSF magnitude (2)	[ucd=phot.mag;em.opt.R]
+#Column	Sample	(a8)	Selection algorithm used to find the binary	[ucd=meta.note]
+#Column	SDSS	(A4)	Simbad column added by the CDS	[ucd=meta.ref.url]
+n_Name1	Name1	z1	z2	dV	r	chi2	RA1	DE1	rmag1	rmag2	Sample	SDSS
+ 	 	 	 	km/s	kpc	 	"h:m:s"	"d:m:s"	mag	mag	 	
+-	---------------	------	------	-----	-----	------	-----------	-----------	-----	-----	--------	----
+2	SDSSJ0048-1051A	 1.555	 1.560	  560	 22.1	   5.8	00 48 00.77	-10 51 48.6	20.21	19.73	{chi}^2^	SDSS
+

@@ -1,0 +1,55 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:58:00 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:58:00	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F762%2FL19&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_17629019
+#Name: J/ApJ/762/L19
+#Title: Quasar pairs spectroscopy (Prochaska+, 2013)
+#INFO	ivoid=ivo://cds.vizier/j/apj/762/l19	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/762/l19	    IVOID of underlying data collection
+#INFO	creator=Prochaska J.X.	    First author or institution
+#INFO	cites=bibcode:2013ApJ...762L..19P	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2013	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/762/L19	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.17629019	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-12-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_762_L19_table1:
+#Name: J/ApJ/762/L19/table1
+#Title: Sample quasar pairs
+#Column	FName	(A19)	Foreground QSO identifier (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	zfg	(F6.3)	[1.6/3.3] Foreground Quasar redshift estimate	[ucd=src.redshift;pos.heliocentric]
+#Column	BName	(A19)	Background QSO identifier (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id.assoc]
+#Column	zbg	(F6.3)	[1.6/3.8] Background Quasar redshift estimate	[ucd=src.redshift;pos.heliocentric]
+#Column	rho	(I3)	[31/299] Impact parameter {rho}	[ucd=src.impactParam]
+#Column	Sep	(F4.1)	Separation {theta} between the foreground and background quasars	[ucd=pos;arith.diff]
+#Column	Inst	(A5)	Spectrum instrument identifier (SDSS, BOSS, GMOS, LRISb or MagE)	[ucd=meta.id;instr]
+#Column	zLya	(F7.4)	[1.6/3.3] Redshift characterizing Ly{alpha} absorption in the spectrum of the background QSO	[ucd=src.redshift;pos.heliocentric]
+#Column	f_logNHI	(A1)	Limit flag on logNHI	[ucd=meta.code]
+#Column	logNHI	(F5.2)	[18/21.2] Log H I column density	[ucd=phys.columnDensity]
+#Column	f_W1334	(A1)	Limit flag on W1334	[ucd=meta.code]
+#Column	W1334	(F5.2)	[0.04/2.8]? Equivalent width of CII 1334{AA} line	[ucd=spect.line.eqWidth]
+#Column	f_W1548	(A1)	Limit flag on W1548	[ucd=meta.code]
+#Column	W1548	(F5.2)	[0.09/2.3]? Equivalent width of CIV 1548{AA} line	[ucd=spect.line.eqWidth]
+#Column	OT	(I2)	[-1/1]? Optical thickness flag at Lyman limit: -1=thin, 1=thick, 0=ambiguous	[ucd=meta.code]
+#Column	Sloan	(a5)	Display the online SDSS data for the foreground QSO	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	NED	(A3)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from Foreground quasar name (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from Foreground quasar name (declination part)	[ucd=pos.eq.dec;meta.main]
+FName	zfg	BName	zbg	rho	Sep	Inst	zLya	f_logNHI	logNHI	f_W1334	W1334	f_W1548	W1548	OT	Sloan	SimbadName	NED	_RA	_DE
+ 	 	 	 	kpc	arcsec	 	 	 	[cm-2]	 	0.1nm	 	0.1nm	 	 	 	 	deg	deg
+-------------------	------	-------------------	------	---	----	-----	-------	-	-----	-	-----	-	-----	--	-----	--------------------------------------------------	---	---------	---------
+J002126.10-025222.0	 2.692	J002123.80-025210.9	 3.291	299	36.2	BOSS 	 2.7010	<	18.80	 	     	<	 0.44	 0	Sloan	SDSS J002126.10-025222.0;SDSS J002123.80-025210.9 	NED	005.35875	-02.87278
+

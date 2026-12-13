@@ -1,0 +1,67 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:58:00 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:58:00	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F860%2F41&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_18600041
+#Name: J/ApJ/860/41
+#Title: Spectral & environment properties of z~2 QSO pairs (Lusso+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/apj/860/41	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/860/41	    IVOID of underlying data collection
+#INFO	creator=Lusso E.	    First author or institution
+#INFO	cites=bibcode:2018ApJ...860...41L	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/860/41	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.18600041	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-05-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_860_41_table1:
+#Name: J/ApJ/860/41/table1
+#Title: Full WFC3 quasars
+#Column	Name	(A24)	Identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	umag	(F5.2)	[18.2/21.9]? SDSS u^*^ band model magnitude	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F5.2)	[18.2/21.6]? SDSS g^*^ band model magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F5.2)	[18.1/21.7]? SDSS r^*^ band model magnitude	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F5.2)	[17.9/22]? SDSS i^*^ band model magnitude	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F5.2)	[17.6/22]? SDSS z^*^ band model magnitude	[ucd=phot.mag;em.opt.I]
+#Column	Rperp	(F5.1)	[8.7/151.4]? Transverse proper separation	[ucd=pos.distance]
+#Column	ASep	(F5.2)	[1/17.6]? Angular separation	[ucd=pos.angDistance]
+#Column	z	(F6.3)	[1.8/2.7] Spectroscopic redshift estimate	[ucd=src.redshift]
+#Column	sigma	(I4)	[0/1068] Uncertainty in z	[ucd=stat.error;src.redshift]
+#Column	Line	(a14)	Emission line used to determine z	[ucd=meta.id;spect.line]
+#Column	Inst	(A4)	Survey/instrument/telescope used to determine z (1)	[ucd=instr.setup]
+#Column	Note	(A5)	An additional note	[ucd=meta.note]
+#Column	f_Note	(A1)	Flag on Note (2)	[ucd=meta.note]
+#Column	Sloan	(a5)	Display the online SDSS data for the nearest object	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+Name	RAJ2000	DEJ2000	umag	gmag	rmag	imag	zmag	Rperp	ASep	z	sigma	Line	Inst	Note	f_Note	Sloan	Simbad	NED
+ 	deg	deg	mag	mag	mag	mag	mag	kpc	arcsec	 	km/s	 	 	 	 	 	 	
+------------------------	----------	----------	-----	-----	-----	-----	-----	-----	-----	------	----	--------------	----	-----	-	-----	------	---
+SDSS J002423.88-012827.6	006.099520	-01.474347	19.11	18.91	18.76	18.67	18.51	 46.2	 5.34	 2.047	 275	MgII          	MagE	     	 	Sloan	Simbad	NED
+
+#Table	J_ApJ_860_41_table2:
+#Name: J/ApJ/860/41/table2
+#Title: WFC3 stacked spectrum corrected for IGM absorption
+#Column	lambda	(F11.6)	[688.5/1994.7] Rest-frame wavelength; Angstroms	[ucd=em.wl]
+#Column	FAll	(F9.6)	[0.6/4.5] Mean all WFC3 quasar flux per Angstrom (1)	[ucd=phot.flux]
+#Column	e_FAll	(F9.6)	[0.0001/0.4] Uncertainty from bootstrap in FAll	[ucd=stat.error]
+#Column	FPairs	(F9.6)	[0.6/4.5] Mean pair only quasar flux per Angstrom (1)	[ucd=phot.flux]
+#Column	e_FPairs	(F9.6)	[0.0001/0.4] Uncertainty from bootstrap in FPair	[ucd=stat.error]
+lambda	FAll	e_FAll	FPairs	e_FPairs
+0.1nm	 	 	 	
+-----------	---------	---------	---------	---------
+ 688.575684	 1.412243	 0.326045	 1.423020	 0.330579
+

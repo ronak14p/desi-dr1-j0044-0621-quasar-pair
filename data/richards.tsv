@@ -1,0 +1,92 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:58	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F219%2F39&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22190039
+#Name: J/ApJS/219/39
+#Title: QSOs selection from SDSS and WISE (Richards+, 2015)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/219/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/219/39	    IVOID of underlying data collection
+#INFO	creator=Richards G.T.	    First author or institution
+#INFO	cites=bibcode:2015ApJS..219...39R	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/219/39	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22190039	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-06-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_219_39_master:
+#Name: J/ApJS/219/39/master
+#Title: *Master quasar catalog (table 1)
+#Column	RAJ2000	(F10.6)	Right ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	C	(I3)	Link to photometry details for this QSO candidate	[ucd=meta.ref.url]
+#Column	Au	(F6.3)	[0.01/6.2] Magnitudes of Galactic extinction in u-band (EXTINCTION_U)	[ucd=phys.absorption]
+#Column	Ag	(F6.3)	[0.009/4.6] Magnitudes of Galactic extinction in g-band (EXTINCTION_G)	[ucd=phys.absorption]
+#Column	Ar	(F6.3)	[0.006/3.3] Magnitudes of Galactic extinction in r-band (EXTINCTION_R)	[ucd=phys.absorption]
+#Column	Ai	(F6.3)	[0.005/2.5] Magnitudes of Galactic extinction in i-band (EXTINCTION_I)	[ucd=phys.absorption]
+#Column	Az	(F6.3)	[0.003/1.8] Magnitudes of Galactic extinction in i-band (EXTINCTION_Z)	[ucd=phys.absorption]
+#Column	zBest1	(F6.3)	[0.06/5.5]?=0 First zBest value (ZBEST1)	[ucd=src.redshift.phot]
+#Column	r_zBest	(I5)	[1/10113] Redshift source flag (SOURCEBIT) (3)	[ucd=meta.ref;pos.frame]
+#Column	zpkP	(F5.2)	[0/1] Peak of the redshift probability (XDQSOZ_PEAKPROB) (7)	[ucd=stat.fit.goodness]
+#Column	zpkFWHM	(F5.2)	[0/3.2] FWHM of the redshift peak (7) (XDQSOZ_PEAKFWHM)	[ucd=stat.error]
+#Column	Npk	(I1)	[0/8] Number of peaks in photo-z distribution (XDQSOZ_NPEAKS) (7)	[ucd=meta.number]
+RAJ2000	DEJ2000	C	Au	Ag	Ar	Ai	Az	zBest1	r_zBest	zpkP	zpkFWHM	Npk
+deg	deg	 	mag	mag	mag	mag	mag	 	 	 	 	
+----------	----------	---	------	------	------	------	------	------	-----	-----	-----	-
+011.086607	+06.362163	  1	 0.196	 0.144	 0.105	 0.079	 0.056	      	 1024	 0.77	 0.29	3
+011.090350	+06.361088	  1	 0.198	 0.146	 0.106	 0.080	 0.057	      	 1152	 0.84	 0.21	3
+011.092607	+06.364409	  1	 0.198	 0.146	 0.106	 0.080	 0.057	      	 1024	 0.98	 0.37	1
+
+
+#Table	J_ApJS_219_39_cand:
+#Name: J/ApJS/219/39/cand
+#Title: *Optical+MIR photometric quasar candidates catalog (table 2)
+#Column	RAJ2000	(F10.6)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Class	(a6)	Spectral classification (QSO, GALAXY, STAR, CELG, ??, or U) (1)	[ucd=src.class]
+#Column	zsp	(F8.5)	[0/6.7]? Spectroscopic redshift	[ucd=src.redshift]
+#Column	umag	(F6.3)	[15/31.7] SDSS u-band AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.opt.U]
+#Column	e_umag	(F6.3)	[0.003/99.99]? Error on u-band magnitude	[ucd=stat.error;phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	[15/27.4] SDSS g-band AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.opt.B]
+#Column	e_gmag	(F6.3)	[0.003/44] Error on g-band magnitude	[ucd=stat.error;phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[15/25.9] SDSS r-band AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F6.3)	[0.002/18] Error on r-band magnitude	[ucd=stat.error;phot.mag;em.opt.R]
+#Column	imag	(F6.3)	[14.9/25] SDSS i-band AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(F6.3)	[0.002/21] Error on i-band magnitude	[ucd=stat.error;phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	[15/24.5] SDSS z-band AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.opt.I]
+#Column	e_zmag	(F6.3)	[0.003/16] Error on z-band magnitude	[ucd=stat.error;phot.mag;em.opt.I]
+#Column	3.6mag	(F6.3)	[12.8/23.8] 3.6um AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_3.6mag	(F6.3)	[0.02/0.7] Error on 3.6um magnitude	[ucd=stat.error]
+#Column	4.5mag	(F6.3)	[12.5/24.2] 4.5um AB magnitude, corrected for Galactic extinction	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_4.5mag	(F6.3)	[0.01/0.7] Error on 4.5um magnitude	[ucd=stat.error]
+#Column	Ymag	(F6.3)	[14.6/26]? Y-band Vega magnitude from UKIDSS or VHS (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Ymag	(F6.3)	[0.003/46]? Error in Y-band magnitude	[ucd=stat.error;phot.mag;em.opt.B]
+#Column	Jmag	(F6.3)	[13.9/21]? J-band Vega magnitude from UKIDSS or VHS (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	[0.002/0.5]? Error in J-band magnitude	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	[13.2/20.3]? H-band Vega magnitude from UKIDSS or VHS (2)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	[0.002/0.6]? Error in H-band magnitude	[ucd=stat.error;phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	[11.8/19.6]? K-band Vega magnitude from UKIDSS or VHS (2)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	[0.001/0.7]? Error in K-band magnitude	[ucd=stat.error;phot.mag;em.IR.K]
+#Column	zphO	(F7.3)	[0.005/100] Best photometric redshift [ugriz] (ZPHOTBEST)	[ucd=src.redshift.phot]
+#Column	pm	(F7.3)	[0.005/193]? Proper motion in milliarcseconds per year	[ucd=pos.pm]
+RAJ2000	DEJ2000	Class	zsp	umag	e_umag	gmag	e_gmag	rmag	e_rmag	imag	e_imag	zmag	e_zmag	3.6mag	e_3.6mag	4.5mag	e_4.5mag	Ymag	e_Ymag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	zphO	pm
+deg	deg	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	mas/yr
+----------	----------	------	--------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	-------	-------
+011.086607	+06.362163	U     	        	21.699	 0.155	21.570	 0.061	21.474	 0.060	21.393	 0.079	20.884	 0.193	19.175	 0.087	19.347	 0.251	      	      	19.257	 0.144	18.641	 0.148	17.762	 0.128	  0.365	
+011.090350	+06.361088	QSO   	 1.04665	20.690	 0.061	20.425	 0.024	20.072	 0.019	19.964	 0.025	19.777	 0.066	18.368	 0.054	18.046	 0.076	19.412	 0.089	18.820	 0.097	18.087	 0.090	17.186	 0.076	  0.995	
+011.092607	+06.364409	U     	        	20.512	 0.054	20.370	 0.024	20.017	 0.018	20.009	 0.025	19.868	 0.071	18.421	 0.054	18.105	 0.078	19.372	 0.086	19.045	 0.119	18.343	 0.113	17.184	 0.076	  1.015	
+

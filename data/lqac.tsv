@@ -1,0 +1,66 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F683%2FA112&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_36830112
+#Name: J/A+A/683/A112
+#Title: Large Quasar Astrometric Catalogue 6, LQAC-6 (Souchay+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/683/a112	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/683/a112	    IVOID of underlying data collection
+#INFO	creator=Souchay J.	    First author or institution
+#INFO	cites=bibcode:2024A&A...683A.112S	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/683/A112	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36830112	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2016.000:	eq_FK5 J2000
+#Table	J_A_A_683_A112_lqac6:
+#Name: J/A+A/683/A112/lqac6
+#Title: 6th release of LQAC
+#Column	LQACN	(I7)	Source number order in lqac-6	[ucd=meta.id;meta.main]
+#Column	Nature	(A6)	Nature of the object (3)	[ucd=meta.code.class]
+#Column	RAJ2000	(F14.10)	Optimized Right ascension (J2000) or ICRS Ep=2016 for Source=DR3 (6)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F14.10)	Optimized Declination (J2000) or ICRS Ep=2016 for Source=DR3 (6)	[ucd=pos.eq.dec;meta.main]
+#Column	Gmag	(F7.4)	? Photometric magnitude in Optical G in Gaia DR3 band	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)	? Photometric magnitude in Optical BP in Gaia DR3 band	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	? Photometric magnitude in Optical RP in Gaia DR3 band	[ucd=phot.mag;em.opt.R]
+#Column	zorigin	(F8.5)	? Redshift in Original catalogue	[ucd=src.redshift;pos.heliocentric]
+#Column	FUV	(F6.3)	? F UV FLUX (AB) magnitude	[ucd=phot.mag;em.UV.100-200nm]
+#Column	XNUV	(F6.3)	? XN UV FLUX (AB) magnitude	[ucd=phot.mag;em.UV]
+#Column	umag	(F6.3)	? Photometric magnitude in Optical u band between 300 and 400 nm (10)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	? Photometric magnitude in Optical g band between 400 and 500 nm (10)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? Photometric magnitude in Optical r band between 600 and 750 nm (10)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	? Photometric magnitude in Optical i band between 750 and 1000 nm (10)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	? Photometric magnitude in Optical z band between 800 and 1000 nm (10)	[ucd=phot.mag;em.opt.I]
+#Column	Ymag	(F6.3)	? Photometric magnitude in Optical Y band between 500 and 600 nm (10)	[ucd=phot.mag;em.IR.J]
+#Column	Jmag	(F6.3)	? Photometric magnitude in Infrared J band between 1000 and 1500 nm (11)	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	? Photometric magnitude in Infrared H band between 1500 and 2000 nm (11)	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	? Photometric magnitude in Infrared K band between 2000 and 3000 nm (11)	[ucd=phot.mag;em.IR.K]
+#Column	W1mag	(F6.3)	? Photometric magnitude in Infrared W1 band 3.4 um (12)	[ucd=phot.mag;em.IR.3-4um]
+#Column	W2mag	(F6.3)	? Photometric magnitude in Infrared W2 band 4.6 um (12)	[ucd=phot.mag;em.IR.4-8um]
+#Column	W3mag	(F6.3)	? Photometric magnitude in Infrared W3 band 12 um (12)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	W4mag	(F6.3)	? Photometric magnitude in Infrared W4 band (W4) 22 um (12)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	_RA.icrs	(F14.10)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F14.10)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+LQACN	Nature	RAJ2000	DEJ2000	Gmag	BPmag	RPmag	zorigin	FUV	XNUV	umag	gmag	rmag	imag	zmag	Ymag	Jmag	Hmag	Kmag	W1mag	W2mag	W3mag	W4mag	_RA.icrs	_DE.icrs
+ 	 	deg	deg	mag	mag	mag	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	deg	deg
+-------	------	--------------	--------------	-------	-------	-------	--------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	--------------	--------------
+  87174	QUASAR	011.0866066236	+06.3621630159	       	       	       	 0.80300	      	22.304	21.986	21.496	21.338	20.960	20.604	      	19.257	18.641	17.762	16.503	15.964	      	      	011.0866066236	+06.3621630159
+  87196	QUASAR	011.0903480813	+06.3610860488	20.2535	20.3724	19.5713	 1.04665	      	21.863	20.822	20.545	20.105	20.038	19.815	20.017	18.820	18.087	17.186	15.875	14.754	11.474	      	011.0903438759	+06.3610879848
+  87226	AGN   	011.0925994141	+06.3644077270	20.3647	20.6217	19.7789	        	      	21.654	20.641	20.499	20.116	20.113	20.014	19.643	19.045	18.343	17.184	16.125	14.936	11.767	      	011.0925958052	+06.3644053443
+

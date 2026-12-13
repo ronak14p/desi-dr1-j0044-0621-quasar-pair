@@ -1,0 +1,76 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:58:00 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:58:01	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F17&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22490017
+#Name: J/ApJS/249/17
+#Title: SDSS QSO DR14 spectral properties (Rakshit+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/249/17	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/249/17	    IVOID of underlying data collection
+#INFO	creator=Rakshit S.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249...17R	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/17	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22490017	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-04-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_249_17_dr14qpsp:
+#Name: J/ApJS/249/17/dr14qpsp
+#Title: Main catalog based on the spectral information
+#Column	SDSS	(A18)	DR14 object designation corrected by CDS	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	PMJ	(A16)	SDSS PLATE-MJD-FIBER	[ucd=meta.id]
+#Column	logL1350	(F9.4)	? Logarithmic continuum luminosity at rest-frame 1350{AA}	[ucd=phys.luminosity;spect.continuum]
+#Column	logL3000	(F9.4)	? Logarithmic continuum luminosity at rest-frame 3000{AA}	[ucd=phys.luminosity;spect.continuum]
+#Column	logL4400	(F9.4)	? Logarithmic continuum luminosity at rest-frame 4400{AA}	[ucd=phys.luminosity;spect.continuum]
+#Column	logL5100	(F9.4)	? Logarithmic continuum luminosity at rest-frame 5100{AA}	[ucd=phys.luminosity;em.opt]
+#Column	logLFe-UV	(F11.6)	? Logarithmic luminosity of the UV FeII complex within the 2200-3090{AA}	[ucd=phys.luminosity;em.UV]
+#Column	logLFe-OP	(F11.6)	? Logarithmic luminosity of the optical FeII complex within the 4435-4685{AA}	[ucd=phys.luminosity;em.opt]
+#Column	logLHa-NA	(F11.6)	? Logarithmic line luminosity of the H{alpha} narrow component	[ucd=phys.luminosity;em.line.Halpha]
+#Column	logLNII6549	(F11.6)	? Logarithmic line luminosity of NII6549	[ucd=phys.luminosity;spect.line]
+#Column	logLNII6585	(F11.6)	? Logarithmic line luminosity of NII6585	[ucd=phys.luminosity;spect.line]
+#Column	logLSII6718	(F11.6)	? Logarithmic line luminosity of SII6718	[ucd=phys.luminosity;spect.line]
+#Column	logLSII6732	(F11.6)	? Logarithmic line luminosity of SII6732	[ucd=phys.luminosity;spect.line]
+#Column	logLHa-BR	(F11.6)	? Logarithmic line luminosity of H{alpha} broad component	[ucd=phys.luminosity;em.line.Halpha]
+#Column	logLHb-NA	(F12.6)	? Logarithmic line luminosity of H{beta} narrow component	[ucd=phys.luminosity;em.line.Hbeta]
+#Column	logLOIII4959C	(F11.6)	? Logarithmic line luminosity of OIII4959 core component	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII5007C	(F12.6)	? Logarithmic line luminosity of OIII5007 core component	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII4959W	(F12.6)	? Logarithmic line luminosity of OIII4959 wing component	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII5007W	(F12.6)	? Logarithmic line luminosity of OIII5007 wing component	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII4959	(F12.6)	? Logarithmic line luminosity of entire OIII4959	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII5007	(F12.6)	? Logarithmic line luminosity of entire OIII5007	[ucd=phys.luminosity;spect.line]
+#Column	logLHeII4687-BR	(F12.6)	? Logarithmic line luminosity of He ii4687 broad component	[ucd=phys.luminosity;spect.line]
+#Column	logLHeII4687-NA	(F12.6)	? Logarithmic line luminosity of HeII4687 narrow component	[ucd=phys.luminosity;spect.line]
+#Column	logLHb-BR	(F12.6)	? Logarithmic line luminosity of H{beta} broad component	[ucd=phys.luminosity;em.line.Hbeta]
+#Column	logLHg-NA	(F12.6)	? Logarithmic line luminosity of H{gamma} narrow component	[ucd=phys.luminosity;spect.line]
+#Column	logLOIII4364	(F12.6)	? Logarithmic line luminosity of OIII4364	[ucd=phys.luminosity;spect.line]
+#Column	logLHg-BR	(F12.6)	? Logarithmic line luminosity of H{gamma} broad component	[ucd=phys.luminosity;spect.line]
+#Column	logLMgII-NA	(F12.6)	? Logarithmic line luminosity of MgII narrow component	[ucd=phys.luminosity;spect.line]
+#Column	logLMgII-BR	(F12.6)	? Logarithmic line luminosity of MgII broad component	[ucd=phys.luminosity;spect.line]
+#Column	logLCIII	(F12.6)	? Logarithmic line luminosity of entire CIII	[ucd=phys.luminosity;spect.line]
+#Column	logLCIV	(F12.6)	? Logarithmic line luminosity of entire CIV	[ucd=phys.luminosity;spect.line]
+#Column	logLLya	(F12.6)	? Logarithmic line luminosity of entire Ly{alpha}	[ucd=phys.luminosity;spect.line]
+#Column	logLNV	(F12.6)	? Logarithmic line luminosity of NV1240	[ucd=phys.luminosity;spect.line]
+#Column	logLbol	(F12.6)	? Logarithmic fiducial bolometric luminosity	[ucd=phys.luminosity]
+#Column	BI-CIV	(F12.6)	? BALnicity index of the CIV absorption trough from Paris et al. (2018, Cat. VII/286)	[ucd=spect.line.eqWidth]
+#Column	Sp	(A2)	Interactive spectrum from SDSS-DR12	[ucd=meta.ref.url]
+SDSS	RAJ2000	DEJ2000	PMJ	logL1350	logL3000	logL4400	logL5100	logLFe-UV	logLFe-OP	logLHa-NA	logLNII6549	logLNII6585	logLSII6718	logLSII6732	logLHa-BR	logLHb-NA	logLOIII4959C	logLOIII5007C	logLOIII4959W	logLOIII5007W	logLOIII4959	logLOIII5007	logLHeII4687-BR	logLHeII4687-NA	logLHb-BR	logLHg-NA	logLOIII4364	logLHg-BR	logLMgII-NA	logLMgII-BR	logLCIII	logLCIV	logLLya	logLNV	logLbol	BI-CIV	Sp
+ 	deg	deg	 	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	[10-7W]	km/s	
+------------------	----------	----------	----------------	---------	---------	---------	---------	-----------	-----------	-----------	-----------	-----------	-----------	-----------	-----------	------------	-----------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	--
+004421.68+062139.9	011.090350	+06.361087	4419-55867-0916 	         	  44.8507	  44.9034	         	  43.013812	           	           	           	           	           	           	           	            	           	            	            	            	            	            	            	            	            	            	   41.268005	   41.845077	   41.624885	   43.094740	   43.243644	            	            	            	   45.562466	            	Sp
+

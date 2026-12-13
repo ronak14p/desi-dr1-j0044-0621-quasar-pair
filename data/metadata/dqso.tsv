@@ -1,0 +1,81 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:54 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:54	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F710%2FA180&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_37100180
+#Name: J/A+A/710/A180
+#Title: Wide-sep. lensed QSOs + dual-QSO cand. from CatNorth (Wu+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/710/a180	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/710/a180	    IVOID of underlying data collection
+#INFO	creator=Wu D.	    First author or institution
+#INFO	cites=bibcode:2026A&A...710A.180W	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/710/A180	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bc-p6/lbia	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-10-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_A_A_710_A180_wslq:
+#Name: J/A+A/710/A180/wslq
+#Title: Wide-separation lensed quasar candidate members (table C1)
+#Column	RA_ICRS	(F15.11)	Gaia DR3 right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia DR3 declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	GroupId	(I9)	Candidate system identifier	[ucd=meta.id;pos.frame]
+#Column	sepMax	(F18.15)	Maximum angular separation in system	[ucd=pos.angDistance;stat.max]
+#Column	zdiff	(F22.19)	Maximum photometric-redshift difference	[ucd=src.redshift;arith.diff]
+#Column	qsoNum	(F4.1)	Number of quasar-candidate members	[ucd=meta.number]
+#Column	IDWenCat	(I7)	? Cluster identifier in WEN_CAT	[ucd=meta.id]
+#Column	IDZouCat	(I10)	? Cluster identifier in ZOU_CAT	[ucd=meta.id]
+#Column	IDeRosCat	(A32)	Cluster identifier in eROSITA cat.	[ucd=meta.id]
+#Column	GaiaDR3	(I19)	Gaia DR3 source identifier	[ucd=meta.id]
+#Column	PS1	(I18)	Pan-STARRS1 identifier	[ucd=meta.id]
+#Column	CatWISE	(A18)	CatWISE2020 identifier	[ucd=meta.id]
+#Column	zGaia	(F19.16)	? Gaia-based redshift estimate	[ucd=src.redshift;pos.heliocentric]
+#Column	zphXGB	(F20.17)	Photometric redshift from XGB model	[ucd=src.redshift;pos.heliocentric]
+#Column	zphTab	(F19.16)	Tabulated photometric redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	zphFTT	(F20.17)	Photometric redshift from FTT method	[ucd=src.redshift;pos.heliocentric]
+#Column	zph	(F20.17)	Adopted photometric redshift	[ucd=src.redshift]
+#Column	zxpNN	(F20.17)	? XP-neural-network redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+RA_ICRS	DE_ICRS	GroupId	sepMax	zdiff	qsoNum	IDWenCat	IDZouCat	IDeRosCat	GaiaDR3	PS1	CatWISE	zGaia	zphXGB	zphTab	zphFTT	zph	zxpNN	_RA.icrs	_DE.icrs
+deg	deg	 	arcsec	 	 	 	 	 	 	 	 	 	 	 	 	 	 	deg	deg
+---------------	---------------	---------	------------------	----------------------	----	-------	----------	--------------------------------	-------------------	------------------	------------------	-------------------	--------------------	-------------------	--------------------	--------------------	--------------------	---------------	---------------
+253.47010072000	+38.76169936000	    10030	23.411220000000000	 1.7070000000000002949	 2.0	       	          	                                	1352021585561433600	154512534701284653	2535p393_b0-001525	 0.3219000000000000	 0.32750000000000001	 0.3186000000000000	 0.34860000000000002	 0.33160000000000001	                    	253.47010072000	+38.76169847111
+
+#Table	J_A_A_710_A180_dqso:
+#Name: J/A+A/710/A180/dqso
+#Title: Dual-QSO candidate members (table C2)
+#Column	RA_ICRS	(F15.11)	Gaia DR3 right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia DR3 declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	GroupId	(I9)	Candidate dual-QSO system identifier	[ucd=meta.id;pos.frame]
+#Column	dV	(F13.8)	Velocity difference between the two quasar candidates	[ucd=phys.veloc;arith.diff]
+#Column	sepMax	(F18.15)	Angular separation between the two quasar candidates	[ucd=pos.angDistance]
+#Column	IDWenCat	(F9.1)	? Cluster identifier in WEN_CAT	[ucd=meta.id]
+#Column	GaiaDR3	(I19)	Gaia DR3 source identifier (from CatNorth)	[ucd=meta.id]
+#Column	PS1	(I18)	Pan-STARRS1 identifier (from CatNorth)	[ucd=meta.id]
+#Column	CatWISE	(A18)	CatWISE2020 identifier (from CatNorth)	[ucd=meta.id]
+#Column	zGaia	(F19.16)	? Gaia-based redshift estimate (from CatNorth)	[ucd=src.redshift;pos.heliocentric]
+#Column	zphXGB	(F7.4)	Photometric redshift from XGB model (from CatNorth)	[ucd=src.redshift;pos.heliocentric]
+#Column	zphTab	(F7.4)	Tabulated photometric redshift (from CatNorth)	[ucd=src.redshift;pos.heliocentric]
+#Column	zphFTT	(F19.16)	Photometric redshift from FTT method (from CatNorth)	[ucd=src.redshift;pos.heliocentric]
+#Column	zph	(F7.4)	Adopted photometric redshift (from CatNorth)	[ucd=src.redshift]
+#Column	zxpNN	(F7.4)	? XP-neural-network redshift (from CatNorth)	[ucd=src.redshift;pos.heliocentric]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+RA_ICRS	DE_ICRS	GroupId	dV	sepMax	IDWenCat	GaiaDR3	PS1	CatWISE	zGaia	zphXGB	zphTab	zphFTT	zph	zxpNN	_RA.icrs	_DE.icrs
+deg	deg	 	km/s	arcsec	 	 	 	 	 	 	 	 	 	 	deg	deg
+---------------	---------------	---------	-------------	------------------	---------	-------------------	------------------	------------------	-------------------	-------	-------	-------------------	-------	-------	---------------	---------------
+219.28985098000	+38.21215336000	    10233	 117.24061488	10.085129999999999	1350679.0	1486735438119385728	153852192898315207	2197p378_b0-000787	 0.5796000000000000	 0.5412	 0.5629	 0.5884000000000000	 0.5642	       	219.28985098000	+38.21215336000
+

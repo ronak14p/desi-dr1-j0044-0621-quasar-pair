@@ -1,0 +1,222 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:43:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:43:19	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F294%2CVII%2F289%2CI%2F355%2CVII%2F295&-c=11.09147+%2B6.36275&-c.rs=22	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	CatalogsExamined=4	
+#  4 catalogues with potential matches were examined.
+#
+#INFO	-c=011.091470+06.362750,rs=22.	
+#Constraint -c.rs=22
+
+#RESOURCE=yCat_7294
+#Name: VII/294
+#Title: The Million Quasars (Milliquas) catalogue, version 8 (Flesch, 2023)
+#INFO	ivoid=ivo://cds.vizier/vii/294	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/294	    IVOID of underlying data collection
+#INFO	creator=Flesch E.W	    First author or institution
+#INFO	cites=bibcode:2023OJAp....6E..49F	    Article or Data origin sources
+#INFO	journal=OJAp	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/294	    Dataset landing page
+#INFO	publication_date=2024-02-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_294_catalog:
+#Name: VII/294/catalog
+#Title: The catalogue (v8), 30-Jul-2023
+#Column	RAJ2000	(F11.7)	Right ascension (J2000) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	Name	(A25)	ID from the literature, or J2000 (2)	[ucd=meta.id;meta.main]
+#Column	Type	(A4)	Classification of object, and associations (3)	[ucd=meta.code.class;src.class]
+#Column	Rmag	(F5.2)	? Red optical magnitude (4)	[ucd=phot.mag;em.opt.R]
+#Column	Bmag	(F5.2)	? Blue optical magnitude (4)	[ucd=phot.mag;em.opt.B]
+#Column	Comment	(A3)	Comment on optical object (5)	[ucd=meta.note;spect.dopplerVeloc.opt]
+#Column	R	(A1)	[1nx-] Red optical PSF class (6)	[ucd=src.class.starGalaxy]
+#Column	B	(A1)	[1nx-] Blue optical PSF class (6)	[ucd=src.class.starGalaxy]
+#Column	z	(F6.3)	? Redshift from the literature or estimated (7)	[ucd=src.redshift]
+#Column	rName	(A6)	Citation for name (8)	[ucd=meta.bib]
+#Column	rz	(A6)	Citation for redshift (8)	[ucd=meta.bib]
+#Column	XName	(A22)	X-ray ID, if any (9)	[ucd=meta.id.assoc]
+#Column	RName	(A22)	Radio ID, if any (9)	[ucd=meta.id.assoc]
+#Column	Lobe1	(A22)	Radio lobe ID or extra R/X ID, if any (9)	[ucd=meta.id.assoc]
+#Column	Lobe2	(A22)	Radio lobe ID or extra R/X ID, if any (9)	[ucd=meta.id.assoc]
+RAJ2000	DEJ2000	Name	Type	Rmag	Bmag	Comment	R	B	z	rName	rz	XName	RName	Lobe1	Lobe2
+deg	deg	 	 	mag	mag	 	 	 	 	 	 	 	 	 	
+-----------	-----------	-------------------------	----	-----	-----	---	-	-	------	------	------	----------------------	----------------------	----------------------	----------------------
+011.0866031	+06.3621557	SDSS J004420.78+062143.7 	Q   	19.82	21.07	pmN	1	-	 0.804	DR16Q 	DR16  	                      	                      	                      	
+011.0903386	+06.3610888	SDSS J004421.68+062139.9 	Q   	20.15	20.59	gG 	1	1	 1.047	DR16Q 	DR16Q 	                      	                      	                      	
+
+
+#RESOURCE=yCat_7289
+#Name: VII/289
+#Title: SDSS quasar catalog, sixteenth data release (DR16Q) (Lyke+, 2020)
+#INFO	ivoid=ivo://cds.vizier/vii/289	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/289	    IVOID of underlying data collection
+#INFO	creator=Lyke B.W.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..250....8L	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/289	    Dataset landing page
+#INFO	publication_date=2021-03-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_289_dr16q:
+#Name: VII/289/dr16q
+#Title: The SDSS quasar-only catalog from DR16 (DR16Q)
+#Column	SDSS	(A18)	SDSS-DR16 designation (HHMMSS.ss+DDMMSS.s; J2000) (SDSS_NAME)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-17.53/84.44] Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Plate	(I5)	Spectroscopic plate number (G1)	[ucd=obs.field]
+#Column	MJD	(I5)	[51608/58543] Spectroscopic Modified Julian Date (G1)	[ucd=time.epoch]
+#Column	Fiber	(I4)	Spectroscopic fiber number (FIBERID) (G1)	[ucd=meta.number;pos.parallax.spect]
+#Column	Class	(I2)	[0/50]? Object classification from visual inspection (CLASS_PERSON) (2)	[ucd=meta.code.class;src.class]
+#Column	QSO	(I1)	[1/2] Flag indicating quasars included in final catalog (1=QSO; 2=questionable -- see Section 3.6) (IS_QSO_FINAL)	[ucd=meta.code]
+#Column	z	(F11.6)	[-0.0027/7.03]? Best available redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	r_z	(a9)	Source for redshift z (SOURCE_Z) (3)	[ucd=meta.ref;pos.frame]
+#Column	umag	(F10.4)	[14.2/31]? PSF (AB) magnitude in u band (not corrected for Galactic extinction) (PSFMAGu)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F10.4)	[14.3/26.4]? PSF (AB) magnitude in g band (not corrected for Galactic extinction) (PSFMAGg)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F10.4)	[14.4/26.6]? PSF (AB) magnitude in r band (not corrected for Galactic extinction) (PSFMAGr)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F10.4)	[14/30]? PSF (AB) magnitude in i band (not corrected for Galactic extinction) (PSFMAGi)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F10.4)	[14.3/24.5]? PSF (AB) magnitude in z band (not corrected for Galactic extinction) (PSFMAGz)	[ucd=src.redshift;pos.heliocentric]
+#Column	e_umag	(D12.5)	[0.007/2.7e+6]? umag uncertainty (PSFMAGERRu)	[ucd=stat.error;phot.mag]
+#Column	e_gmag	(D12.5)	[0.007/38]? gmag uncertainty (PSFMAGERRg)	[ucd=stat.error;phot.mag]
+#Column	e_rmag	(D12.5)	[0.005/26]? rmag uncertainty (PSFMAGERRr)	[ucd=stat.error;phot.mag]
+#Column	e_imag	(D12.5)	[0.006/2.4e+6]? imag uncertainty (PSFMAGERRi)	[ucd=stat.error;phot.mag]
+#Column	e_zmag	(D12.5)	[0.008/114]? zmag uncertainty (PSFMAGERRz)	[ucd=stat.error;phot.mag]
+#Column	Extu	(F12.6)	[0.009/3.8]? Galactic extinction in the u-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONu)	[ucd=phys.absorption]
+#Column	Extg	(F12.6)	[0.007/2.8]? Galactic extinction in the g-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONg)	[ucd=phys.absorption]
+#Column	Extr	(F12.6)	[0.005/2.1]? Galactic extinction in the r-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONr)	[ucd=phys.absorption]
+#Column	Exti	(F12.6)	[0.003/1.6]? Galactic extinction in the i-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONi)	[ucd=phys.absorption]
+#Column	Extz	(F12.6)	[0.002/1.1]? Galactic extinction in the z-band from Schlafly & Finkbeiner (2011ApJ...737..103S) (EXTINCTIONz)	[ucd=phys.absorption]
+#Column	FFUV	(F9.4)	[-1.4/1318] FUV flux for GALEX in nMgy (FUV)	[ucd=phot.flux;em.UV]
+#Column	FNUV	(F9.4)	[-1.3/1235] NUV flux for GALEX in nMgy (NUV)	[ucd=phot.flux;em.UV]
+#Column	FY	(D12.5)	[-5e-30/1.2e-29]? Y-band flux density from UKIDSS (YFLUX)	[ucd=phot.flux.density;em.IR]
+#Column	FJ	(D12.5)	? J-band flux density from UKIDSS (JFLUX)	[ucd=phot.flux.density;em.IR.J]
+#Column	FH	(D12.5)	? H-band flux density from UKIDSS (HFLUX)	[ucd=phot.flux.density;em.IR.H]
+#Column	FK	(D12.5)	? K-band flux density from UKIDSS (KFLUX)	[ucd=phot.mag;em.IR.K]
+#Column	FW1	(D12.5)	[-84770/197356] WISE flux in the W1 band (3.4um; Vega, nanomaggies) (W1_FLUX) (5)	[ucd=phot.mag;em.IR.3-4um]
+#Column	fracW1	(F9.6)	[-1/1] Fraction of source in profile-weighted fit (W1_SRC_FRAC)	[ucd=stat.fit.omc]
+#Column	FW2	(D12.5)	[-127664/527681] WISE flux in the W2 band (4.6um; Vega, nanomaggies) (W2_FLUX)	[ucd=phot.mag;em.IR.4-8um]
+#Column	fracW2	(F9.6)	[-1/1] Fraction of source in the profile-weighted fit (W2_SRC_FRAC)	[ucd=stat.fit.omc]
+#Column	2RXS	(A16)	2nd ROSAT identifier ( 2RXS_ID)	[ucd=meta.id.cross]
+#Column	Gaia	(I19)	? Gaia DR2 identifier (GAIA_DESIGNATION)	[ucd=meta.id.cross]
+#Column	Sp	(A2)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+SDSS	RAJ2000	DEJ2000	Plate	MJD	Fiber	Class	QSO	z	r_z	umag	gmag	rmag	imag	zmag	e_umag	e_gmag	e_rmag	e_imag	e_zmag	Extu	Extg	Extr	Exti	Extz	FFUV	FNUV	FY	FJ	FH	FK	FW1	fracW1	FW2	fracW2	2RXS	Gaia	Sp	Simbad
+ 	deg	deg	 	 	 	 	 	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	3.63uJy	3.63uJy	W/m2/Hz	W/m2/Hz	W/m2/Hz	W/m2/Hz	309.05nJy	 	167.66nJy	 	 	 	 	
+------------------	----------	----------	-----	-----	----	--	-	-----------	---------	----------	----------	----------	----------	----------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	---------	---------	------------	------------	------------	------------	------------	---------	------------	---------	----------------	-------------------	--	------
+004420.78+062143.7	011.086607	+06.362163	 8750	58401	 820	 0	1	   0.803531	PIPE     	   21.8623	   21.7021	   21.5634	   21.4666	   20.9488	 1.55064e-01	 6.08868e-02	 5.99711e-02	 7.89450e-02	 1.92434e-01	    0.161389	    0.125754	    0.086996	    0.064647	    0.048086	   0.5873	   1.1241	 1.25513e-31	 2.95490e-31	 3.13449e-31	 4.58337e-31	 2.52574e+02	 0.879473	 4.49317e+02	 0.889164	                	                   	Sp	Simbad
+004421.68+062139.9	011.090350	+06.361088	 4419	55867	 916	 3	1	   1.047000	VI       	   20.9063	   20.5882	   20.1481	   20.0736	   19.8321	 7.26106e-02	 3.30760e-02	 2.14732e-02	 2.95866e-02	 7.67095e-02	    0.162924	    0.126949	    0.087823	    0.065262	    0.048543	  -0.2485	   1.6102	 3.44945e-31	 4.35674e-31	 5.41213e-31	 7.67939e-31	 5.24359e+02	 0.908718	 1.42110e+03	 0.919149	                	2556240117967056000	Sp	Simbad
+
+
+#Table	VII_289_superset:
+#Name: VII/289/superset
+#Title: The "superset" of all SDSS-IV/eBOSS objects targeted as quasars
+#Column	DR16Q	(I3)	Source is included in SDSS quasar-only catalog	[ucd=meta.ref.url]
+#Column	SDSS	(A18)	SDSS-DR16 designation (HHMMSS.ss+DDMMSS.s; J2000) (SDSS_NAME)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-17.53/84.44] Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Plate	(I5)	Spectroscopic plate number (G1)	[ucd=obs.field]
+#Column	MJD	(I5)	[51608/58543] Spectroscopic Modified Julian Date (G1)	[ucd=time.epoch]
+#Column	Fiber	(I4)	Spectroscopic fiber number (FIBERID) (G1)	[ucd=meta.note]
+#Column	Class	(I2)	[0/50]? Object classification from visual inspection (CLASS_PERSON) (2)	[ucd=meta.code.class;src.class]
+#Column	QSO	(I2)	Flag indicating quasars included in final catalog (1=QSO; 2=questionable -- see Section 3.6) (IS_QSO_FINAL)	[ucd=meta.code]
+#Column	z	(F11.6)	[-0.012/7.06]? Best available redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	r_z	(a9)	Source for redshift z (SOURCE_Z) (3)	[ucd=meta.ref;pos.frame]
+#Column	Sp	(A2)	Display the SDSS data for this quasar	[ucd=meta.ref.url]
+DR16Q	SDSS	RAJ2000	DEJ2000	Plate	MJD	Fiber	Class	QSO	z	r_z	Sp
+ 	 	deg	deg	 	 	 	 	 	 	 	
+---	------------------	----------	----------	-----	-----	----	--	--	-----------	---------	--
+  1	004420.78+062143.7	011.086607	+06.362163	 8750	58401	 820	 0	 1	   0.803531	PIPE     	Sp
+  1	004420.78+062143.7	011.086607	+06.362163	11054	58424	 452	 0	 1	   0.802677	PIPE     	Sp
+  1	004421.68+062139.9	011.090350	+06.361088	 4419	55867	 916	 3	 1	   1.047000	VI       	Sp
+
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	e_RA_ICRS	(F7.4)	Standard error of right ascension (ra_error)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DE_ICRS	(F7.4)	Standard error of declination (dec_error)	[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F9.4)	? Parallax (parallax)	[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)	? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax.trig]
+#Column	PM	(F9.3)	? Total proper motion (pm)	[ucd=pos.pm;pos.eq]
+#Column	pmRA	(F9.3)	? Proper motion in right ascension direction, pmRA*cosDE (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	? Standard error of proper motion in right ascension direction (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	? Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	? Standard error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	RUWE	(F7.3)	? Renormalised unit weight error (ruwe)	[ucd=stat.error]
+#Column	FG	(F16.5)	? G-band mean flux (phot_g_mean_flux)	[ucd=phot.flux;em.opt]
+#Column	e_FG	(E11.4)	? Error on G-band mean flux (phot_g_mean_flux_error)	[ucd=stat.error;phot.flux;em.opt]
+#Column	Gmag	(F9.6)	? G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	FBP	(E11.4)	? Integrated BP mean flux (phot_bp_mean_flux)	[ucd=phot.flux;em.opt.B]
+#Column	e_FBP	(E11.4)	? Error on the integrated BP mean flux (phot_bp_mean_flux_error)	[ucd=stat.error;phot.flux;em.opt.B]
+#Column	BPmag	(F9.6)	? Integrated BP mean magnitude (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	FRP	(E11.4)	? Integrated RP mean flux (phot_rp_mean_flux)	[ucd=phot.flux;em.opt.R]
+#Column	e_FRP	(E11.4)	? Error on the integrated RP mean flux (phot_rp_mean_flux_error)	[ucd=stat.error;phot.flux;em.opt.R]
+#Column	RPmag	(F9.6)	? Integrated RP mean magnitude (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	BP-RP	(F9.6)	? BP-RP colour (bp_rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	RV	(F7.2)	? Radial velocity (radial_velocity)	[ucd=spect.dopplerVeloc.opt;em.opt.I]
+#Column	e_RV	(F5.2)	? Radial velocity error (radial_velocity_error)	[ucd=stat.error;spect.dopplerVeloc.opt;em.opt.I]
+#Column	Vbroad	(F8.4)	? Spectral line broadening parameter (vbroad)	[ucd=spect.dopplerVeloc.opt;em.opt.I]
+#Column	GRVSmag	(F9.6)	? Integrated Grvs magnitude (grvs_mag)	[ucd=phot.mag;em.opt]
+#Column	QSO	(I1)	[0/1] Flag indicating the availability of additional information in the QSO candidates table (in_qso_candidates)	[ucd=meta.code.status]
+#Column	Gal	(I1)	[0/1] Flag indicating the availability of additional information in the galaxy candidates table (in_galaxy_candidates)	[ucd=meta.code.status]
+#Column	NSS	(I1)	[0/7] Flag indicating the availability of additional information in the various Non-Single Star tables (non_single_star)	[ucd=meta.code.status]
+#Column	XPcont	(I1)	[0/1] Flag indicating the availability of mean BP/RP spectrum in continuous representation for this source (has_xp_continuous)	[ucd=meta.code.status]
+#Column	XPsamp	(I1)	[0/1] Flag indicating the availability of mean BP/RP spectrum in sampled form for this source (has_xp_sampled)	[ucd=meta.code.status]
+#Column	RVS	(I1)	[0/1] Flag indicating the availability of mean RVS spectrum for this source (has_rvs)	[ucd=meta.code.status]
+#Column	EpochPh	(I1)	[0/1] Flag indicating the availability of epoch photometry for this source (has_epoch_photometry)	[ucd=meta.code.status]
+#Column	EpochRV	(I1)	[0/1] Flag indicating the availability of epoch radial velocity for this source (has_epoch_rv)	[ucd=meta.code.status]
+#Column	MCMCGSP	(I1)	[0/1] Flag indicating the availability of GSP-Phot MCMC samples for this source (has_mcmc_gspphot)	[ucd=meta.code.status]
+#Column	MCMCMSC	(I1)	[0/1] Flag indicating the availability of MSC MCMC samples for this source (has_mcmc_msc)	[ucd=meta.code.status]
+#Column	And	(I1)	[0/1] Flag indicating that the source is present in the Gaia Andromeda Photometric Survey (GAPS) (in_andromeda_survey)	[ucd=meta.code.status]
+#Column	Teff	(F7.1)	? Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra (teff_gspphot)	[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)	? Surface gravity from GSP-Phot Aeneas best library using BP/RP spectra (logg_gspphot)	[ucd=phys.gravity]
+#Column	[Fe/H]	(F7.4)	? Iron abundance from GSP-Phot Aeneas best library using BP/RP spectra (mh_gspphot)	[ucd=phys.abund.Z]
+#Column	Dist	(F10.4)	? Distance from GSP-Phot Aeneas best library using BP/RP spectra (distance_gspphot)	[ucd=pos.distance;pos.eq]
+#Column	A0	(F7.4)	? Monochromatic extinction A_0 at 547.7nm from GSP-Phot Aeneas best library using BP/RP spectra (azero_gspphot)	[ucd=phys.absorption;em.opt]
+#Column	HIP	(I6)	? HIP cross-id number, van Leeuwen, Cat. I/311 (hip_original_ext_source_id)	[ucd=meta.number;phys.atmol.number]
+#Column	PS1	(I18)	? PS1 cross-id name, Chambers et al., Cat. II/349 (ps1_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	SDSS13	(I19)	? SDSS name, Albareti et al., 2017ApJS..233...25A (sdss13_ext_source_id)	[ucd=meta.id.cross]
+#Column	SKYM2	(I9)	? SkyMapperDR2 cross-id name, Onken et al., 2019PASA...36...33O (skym2_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	TYC2	(a12)	Tycho-2 cross-id name, Hog et al., Cat. I/259 (tyc2_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	URAT1	(a15)	URAT1 name, Zacharias et al., Cat. I/329 (urat1_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	AllWISE	(a19)	ALLWISE cross-id name, Cutri et al., Cat. II/328 (allwise_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	APASS9	(I8)	? APASS9 identification, Henden et al., Cat. II/336 (apass9_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	GSC23	(a10)	GSC2.3 cross-id name, Lasker et al., Cat. I/305 (gsc23_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	RAVE5	(a16)	RAVE DR5 cross-id name, Kunder et al., Cat. III/279 (rave5_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	2MASS	(a17)	2MASS cross-id name, Cutri et al., Cat. II/246 (twomass_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	RAVE6	(a21)	RAVE DR6 cross-id name, Steinmetz et al., Cat. III/283 (rave6_original_ext_source_id)	[ucd=meta.id.cross]
+#Column	RAJ2000	(F15.11)	Barycentric right ascension (ICRS) at Ep=2000.0 (added by CDS) (ra2000)	[ucd=pos.eq.ra]
+#Column	DEJ2000	(F15.11)	Barycentric declination (ICRS) at Ep=2000.0 (added by CDS) (dec2000)	[ucd=pos.eq.dec]
+RA_ICRS	DE_ICRS	Source	e_RA_ICRS	e_DE_ICRS	Plx	e_Plx	PM	pmRA	e_pmRA	pmDE	e_pmDE	RUWE	FG	e_FG	Gmag	FBP	e_FBP	BPmag	FRP	e_FRP	RPmag	BP-RP	RV	e_RV	Vbroad	GRVSmag	QSO	Gal	NSS	XPcont	XPsamp	RVS	EpochPh	EpochRV	MCMCGSP	MCMCMSC	And	Teff	logg	[Fe/H]	Dist	A0	HIP	PS1	SDSS13	SKYM2	TYC2	URAT1	AllWISE	APASS9	GSC23	RAVE5	2MASS	RAVE6	RAJ2000	DEJ2000
+deg	deg	 	mas	mas	mas	mas	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	 	e-/s	e-/s	mag	e-/s	e-/s	mag	e-/s	e-/s	mag	mag	km/s	km/s	km/s	mag	 	 	 	 	 	 	 	 	 	 	 	K	[cm/s2]	[-]	pc	mag	 	 	 	 	 	 	 	 	 	 	 	 	deg	deg
+---------------	---------------	-------------------	-------	-------	---------	-------	---------	---------	------	---------	------	-------	----------------	-----------	---------	-----------	-----------	---------	-----------	-----------	---------	---------	-------	-----	--------	---------	-	-	-	-	-	-	-	-	-	-	-	-------	-------	-------	----------	-------	------	------------------	-------------------	---------	------------	---------------	-------------------	--------	----------	----------------	-----------------	---------------------	---------------	---------------
+011.09259941408	+06.36440772698	2556240117966832896	 0.6292	 0.3262	  -0.6938	 0.6700	    0.969	    0.807	 0.787	    0.536	 0.707	  1.009	       134.60825	 7.9432e-01	20.364687	 7.7045e+01	 6.3443e+00	20.621680	 9.7184e+01	 8.5594e+00	19.778913	 0.842766	       	     	        	         	1	0	0	0	0	0	0	0	0	0	0	       	       	       	          	       	      	115630110925347798	1237669765474484580	         	            	               	                   	        	NB7S001396	                	                 	                     	 11.09259580504	  6.36440534432
+011.09034808133	+06.36108604879	2556240117967056000	 0.6737	 0.3133	   1.1159	 0.7387	    1.036	    0.940	 1.117	   -0.436	 0.792	  0.990	       149.11722	 8.8393e-01	20.253548	 9.6927e+01	 6.0214e+00	20.372430	 1.1766e+02	 6.4255e+00	19.571290	 0.801142	       	     	        	         	1	0	0	0	0	0	0	0	0	0	0	       	       	       	          	       	      	115630110902413822	1237669765474484578	         	            	               	J004421.68+062139.8	        	NB7S016215	                	                 	                     	 11.09034387584	  6.36108798461
+

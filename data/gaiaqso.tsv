@@ -1,0 +1,49 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:48 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:48	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F356%2Fqsocand&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_1356
+#Name: I/356
+#Title: Gaia DR3 Part 2. Extra-galactic (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/356	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/356	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1356....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/356	    Dataset landing page
+#INFO	publication_date=2022-10-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_356_qsocand:
+#Name: I/356/qsocand
+#Title: Parameters derived from various modules dedicated to the classification and characterisation of sources considered as QSO candidates (QSO_candidates)
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	SolID	(I19)	Solution Identifier (solution_id)	[ucd=meta.version]
+#Column	Class	(a26)	Name of best class (in vcclassd.dat table) (vari_best_class_name)	[ucd=meta.code.class]
+#Column	PQSO	(D14.7)	? Probability from DSC-Combmod of being a quasar (data used: BP/RP spectrum, photometry, astrometry) (classprob_dsc_combmod_quasar)	[ucd=stat.probability]
+#Column	PGal	(D14.7)	? Probability from DSC-Combmod of being a galaxy (data used: BP/RP spectrum, photometry, astrometry) (classprob_dsc_combmod_galaxy)	[ucd=stat.probability]
+#Column	z	(F12.9)	? Redshift from QSOC (redshift_qsoc)	[ucd=src.redshift]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2016. (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2016. (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+Source	SolID	Class	PQSO	PGal	z	RA_ICRS	DE_ICRS	_RA.icrs	_DE.icrs
+ 	 	 	 	 	 	deg	deg	deg	deg
+-------------------	-------------------	--------------------------	--------------	--------------	------------	---------------	---------------	---------------	---------------
+2556240117966832896	1636148068921376768	                          	 9.7282790e-01	 1.3471722e-10	 1.768812300	 11.09259941408	 +6.36440772698	 11.09259941408	 +6.36440772698
+2556240117967056000	1636148068921376768	                          	 9.9455786e-01	 4.5782863e-06	 0.165384190	 11.09034808133	 +6.36108604879	 11.09034808133	 +6.36108604879
+

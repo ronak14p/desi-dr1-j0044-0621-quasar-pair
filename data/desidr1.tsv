@@ -1,0 +1,108 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F161&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_5161
+#Name: V/161
+#Title: DESI DR1 redshift catalog (DESI Col.+ 2025)
+#INFO	ivoid=ivo://cds.vizier/v/161	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/161	    IVOID of underlying data collection
+#INFO	creator=DESI Collaboration et al.	    First author or institution
+#INFO	cites=bibcode:2026AJ....171..285D	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/161	    Dataset landing page
+#INFO	publication_date=2026-09-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H:	ICRS
+#Table	V_161_zcatdr1:
+#Name: V/161/zcatdr1
+#Title: DESI DR1 redshift catalog (ZCATALOG), sample output (on a total of 28,425,963 sources)
+#Column	TargetID	(I19)	[-826479526/2882315850818256979] Unique DESI target ID (TARGETID)	[ucd=meta.id;meta.main]
+#Column	RAICRS	(F16.12)	Barycentric Right Ascension ICRS (TARGET_RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F16.12)	[-32/85] Barycentric Declination ICRS (TARGET_DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Survey	(a7)	Survey name (SURVEY)	[ucd=meta.id;meta.dataset]
+#Column	Prog	(a6)	DESI program type - BRIGHT; DARK; BACKUP; OTHER (PROGRAM)	[ucd=meta.id;meta.dataset]
+#Column	Healpix	(I5)	[0/49151] HEALPixel containing this location at NSIDE=64 in the NESTED scheme (HEALPIX)	[ucd=meta.number]
+#Column	z	(D15.8)	[-0.0044/7] Redshift measured by Redrock (Z)	[ucd=src.redshift]
+#Column	e_z	(D15.8)	[0/0.03] Redshift error from redrock (ZERR)	[ucd=stat.error;src.redshift]
+#Column	ZWARN	(I4)	[0/2695] Redshift warning bitmask from Redrock (0=good)	[ucd=meta.code;src.redshift]
+#Column	Chi2	(D15.8)	[2/9e99] Best fit chi squared (CHI2)	[ucd=stat.fit.chi2;meta.modelled]
+#Column	COEFF0	(D15.8)	Redrock template coefficients 0 (COEFF_0)	[ucd=meta.number]
+#Column	COEFF1	(D15.8)	Redrock template coefficients 1 (COEFF_1)	[ucd=meta.number]
+#Column	COEFF2	(D15.8)	Redrock template coefficients 2 (COEFF_2)	[ucd=meta.number]
+#Column	COEFF3	(D15.8)	Redrock template coefficients 3 (COEFF_3)	[ucd=meta.number]
+#Column	COEFF4	(D15.8)	Redrock template coefficients 4 (COEFF_4)	[ucd=meta.number]
+#Column	COEFF5	(D15.8)	Redrock template coefficients 5 (COEFF_5)	[ucd=meta.number]
+#Column	COEFF6	(D15.8)	Redrock template coefficients 6 (COEFF_6)	[ucd=meta.number]
+#Column	COEFF7	(D15.8)	Redrock template coefficients 7 (COEFF_7)	[ucd=meta.number]
+#Column	COEFF8	(D15.8)	Redrock template coefficients 8 (COEFF_8)	[ucd=meta.number]
+#Column	COEFF9	(D15.8)	Redrock template coefficients 9 (COEFF_9)	[ucd=meta.number]
+#Column	Npix	(I4)	[0/7933] Number of unmasked pixels contributing to the Redrock fit (NPIXELS)	[ucd=meta.number]
+#Column	OType	(a6)	Spectral type of Redrock best fit template (SPECTYPE) (1)	[ucd=src.class]
+#Column	SubType	(A3)	Spectral subtype (SUBTYPE)	[ucd=src.spType]
+#Column	delChi2	(D15.8)	[0/3.6e7] Chi2 difference between first- and second-best redrock template fits (DELTACHI2)	[ucd=stat.fit.chi2;arith.diff]
+#Column	COADD_FIBER	(I10)	[0/1098907648] Bitwise-AND of input FIBERSTATUS (COADD_FIBERSTATUS) (2)	[ucd=meta.code]
+#Column	pmRA	(F9.3)	[-4513/3980] Reference catalog proper motion in the RA direction (PMRA)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-3438/2106] Reference catalog proper motion in the Dec direction (PMDEC)	[ucd=pos.pm;pos.eq.dec]
+#Column	RefEp	(F9.4)	[0/2021.97] Reference catalog reference epoch (e.g.; 2015.5 for GaiaDR2) (REF_EPOCH)	[ucd=time.epoch;pos.pm]
+#Column	Type	(A3)	Object type: TGT; SKY; NON; BAD (OBJTYPE)	[ucd=meta.code]
+#Column	Obs	(I3)	[0/575] Flag the target to be observed in graytime (OBSCONDITIONS)	[ucd=meta.code]
+#Column	Release	(I4)	[-1/9012] Legacy Surveys (LS) Release (RELEASE) (3)	[ucd=meta.id]
+#Column	BrickName	(a8)	Brick name from tractor input (BRICKNAME)	[ucd=meta.id]
+#Column	BrickID	(I6)	[0/785162] Brick ID from tractor input (BRICKID)	[ucd=meta.id]
+#Column	ObjID	(I5)	[-1/31798] OBJID (unique to brick; but not to file) (BRICK_OBJID)	[ucd=meta.id]
+#Column	MType	(A4)	Morphological Model type (MORPHTYPE) (4)	[ucd=meta.id;meta.modelled;src.morph]
+#Column	EBV	(F9.6)	[0/4] Galactic extinction E(B-V) reddening from Schlegel+ 1998ApJ...500..525S	[ucd=phot.color.excess]
+#Column	Fg	(D12.5)	[-1771/70844] Legacy Survey (LS) flux from tractor input (g), in nanomaggy units (FLUX_G)	[ucd=phot.mag;em.opt.B]
+#Column	Fr	(D12.5)	[-249/149823] LS flux from tractor input (r), in nanomaggy units (FLUX_R)	[ucd=phot.mag;em.opt.R]
+#Column	Fz	(D12.5)	[-13229/193772] LS flux from tractor input (z), in nanomaggy units (FLUX_Z)	[ucd=phot.mag;em.opt.I]
+#Column	F3.4	(D12.5)	[-224146/9016309] WISE flux in W1 (3.4um), in nanomaggy units (FLUX_W1)	[ucd=phot.mag;em.IR.3-4um]
+#Column	F4.6	(D12.5)	[-2704847/5498148] WISE flux in W2 (4.6um), in nanomaggy units (FLUX_W2)	[ucd=phot.mag;em.IR.4-8um]
+#Column	FFg	(D12.5)	[-92/9471] Predicted g-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing, in nanomaggy units (FIBERFLUX_G)	[ucd=phot.flux;meta.modelled;em.opt.B]
+#Column	FFr	(D12.5)	[-44/12450] Predicted r-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing, in nanomaggy units (FIBERFLUX_R)	[ucd=phot.flux;meta.modelled;em.opt.R]
+#Column	FFz	(D12.5)	[-161/12820] Predicted z-band flux within a fiber of diameter 1.5 arcsec from this object in 1 arcsec Gaussian seeing, in nanomaggy units (FIBERFLUX_Z)	[ucd=phot.flux;meta.modelled;em.opt.I]
+#Column	plx	(F10.6)	[-92.1/161] Reference catalog parallax (PARALLAX)	[ucd=pos.parallax]
+#Column	COADD_EXP	(F10.4)	[0/43506] Summed exposure time for coadd (COADD_EXPTIME)	[ucd=time.duration;obs.exposure]
+#Column	RAFdeg	(F16.12)	Mean (over exposures) RA of actual fiber position (MEAN_FIBER_RA)	[ucd=pos.eq.ra;instr]
+#Column	s_RAFdeg	(D12.5)	[0/106] Standard deviation (over exposures) of RA of actual fiber position (STD_FIBER_RA)	[ucd=stat.stdev;pos.eq.ra]
+#Column	DEFdeg	(F16.12)	Mean (over exposures) DEC of actual fiber position (MEAN_FIBER_DEC)	[ucd=pos.eq.dec;instr]
+#Column	s_DEFdeg	(D12.5)	[0/110] Standard deviation (over exposures) of DEC of actual fiber position (STD_FIBER_DEC)	[ucd=stat.stdev;pos.eq.dec]
+#Column	b_MJD	(F14.8)	Minimum value of the Modified Julian Date (when the shutter was open for the first exposure used in the coadded spectrum) (MIN_MJD)	[ucd=time.epoch;stat.min]
+#Column	B_MJD	(F14.8)	Maximum value of the Modified Julian Date (when the shutter was open for the last exposure used in the coadded spectrum) (MAX_MJD)	[ucd=time.epoch;stat.max]
+#Column	MJD	(F14.8)	[59198.1/59744.5] Mean value of the Modified Julian Date (when the shutter was open for exposures used in the coadded spectrum) (MEAN_MJD)	[ucd=time.epoch]
+#Column	TSNR2_ELG	(D12.5)	ELG template (S/N)^2 summed over B;R;Z (5)	[ucd=stat.snr]
+#Column	TSNR2_GPBBGHT	(D12.5)	Template (S/N)^2 for bright targets in guider pass band (TSNR2_GPBBRIGHT)	[ucd=stat.snr]
+#Column	TSNR2_LYA	(D12.5)	LYA template (S/N)^2 summed over B;R;Z (6)	[ucd=stat.snr]
+#Column	TSNR2_BGS	(D12.5)	BGS template (S/N)^2 summed over B;R;Z (5)	[ucd=stat.snr]
+#Column	TSNR2_GPBBCK	(D12.5)	Template (S/N)^2 for backup targets in guider pass band (TSNR2_GPBBACKUP) (5)	[ucd=stat.snr]
+#Column	TSNR2_QSO	(D12.5)	QSO template (S/N)^2 summed over B;R;Z (5)	[ucd=stat.snr]
+#Column	TSNR2_LRG	(D12.5)	LRG template (S/N)^2 summed over B;R;Z (5)	[ucd=stat.snr]
+#Column	MAIN_PRIM	(I1)	[0/1] Boolean flag (True/False) for the primary coadded spectrum in Main survey (MAIN_PRIMARY)	[ucd=meta.code]
+#Column	SV_PRIM	(I1)	[0/1] Boolean flag (True/False) for the primary coadded spectrum in survey validation (SV1+2+3) (SV_PRIMARY) (7)	[ucd=meta.code]
+#Column	Nsp	(I1)	[1/8] Number of times this TARGETID appears in this catalog (ZCAT_NSPEC)	[ucd=meta.number]
+#Column	ZCAT_PRIM	(I1)	[0/1] Boolean flag (True/False) for the primary coadded spectrum in this zcatalog (ZCAT_PRIMARY)	[ucd=meta.code]
+#Column	Name	(a22)	Human readable identifier of a sky location (DESI Jddd.dddd+dd.dddd; with truncated decimal RA_ICRS/DE_ICRS; precise to 0.36"). Multiple objects can map to a single Name if very close on the sky (DESINAME)	[ucd=meta.id]
+TargetID	RAICRS	DEICRS	Survey	Prog	Healpix	z	e_z	ZWARN	Chi2	COEFF0	COEFF1	COEFF2	COEFF3	COEFF4	COEFF5	COEFF6	COEFF7	COEFF8	COEFF9	Npix	OType	SubType	delChi2	COADD_FIBER	pmRA	pmDE	RefEp	Type	Obs	Release	BrickName	BrickID	ObjID	MType	EBV	Fg	Fr	Fz	F3.4	F4.6	FFg	FFr	FFz	plx	COADD_EXP	RAFdeg	s_RAFdeg	DEFdeg	s_DEFdeg	b_MJD	B_MJD	MJD	TSNR2_ELG	TSNR2_GPBBGHT	TSNR2_LYA	TSNR2_BGS	TSNR2_GPBBCK	TSNR2_QSO	TSNR2_LRG	MAIN_PRIM	SV_PRIM	Nsp	ZCAT_PRIM	Name
+ 	deg	deg	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	mas/yr	mas/yr	yr	 	 	 	 	 	 	 	mag	3.63uJy	3.63uJy	3.63uJy	3.63uJy	3.63uJy	3.63uJy	3.63uJy	3.63uJy	mas	s	deg	arcsec	deg	arcsec	d	d	d	 	 	 	 	 	 	 	 	 	 	 	
+-------------------	----------------	----------------	-------	------	-----	---------------	---------------	----	---------------	---------------	---------------	---------------	---------------	---------------	---------------	---------------	---------------	---------------	---------------	----	------	---	---------------	----------	---------	---------	---------	---	---	----	--------	------	-----	----	---------	------------	------------	------------	------------	------------	------------	------------	------------	----------	----------	----------------	------------	----------------	------------	--------------	--------------	--------------	------------	------------	------------	------------	------------	------------	------------	-	-	-	-	----------------------
+  39627935723815383	011.094835267697	+06.346793532963	main   	bright	18163	 3.61119700e-01	 8.94294824e-05	   0	 7.99816887e+03	 4.84280977e+02	 4.09226587e+02	 2.22882302e+00	 1.71491192e+01	 7.76506888e+00	-2.85654673e+00	 6.85497516e+01	-2.07151177e+00	-8.04722592e-01	-2.13581360e+01	7849	GALAXY	   	 3.09522960e+02	         0	    0.000	    0.000	2015.5000	TGT	516	9010	0111p062	366368	  471	DEV 	 0.039777	 6.10246e+00	 2.62085e+01	 5.55453e+01	 7.12376e+01	 4.45541e+01	 1.64245e+00	 7.05390e+00	 1.49498e+01	  0.000000	  432.2306	 11.094879723301	 0.00000e+00	  6.346799659023	 0.00000e+00	59582.08274029	59582.08274029	59582.08274029	 2.64449e+01	 3.43846e+02	 1.00482e+01	 1.38245e+03	 2.52651e+03	 5.77740e+00	 1.59043e+01	1	0	1	1	DESI J011.0948+06.3467
+  39627935723815280	011.086597264765	+06.362147098079	main   	dark  	18163	 8.03431141e-01	 1.42391726e-04	   0	 8.03802786e+03	 8.14825238e-01	 1.03077729e+02	-3.38192905e+00	 7.73966771e-01	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	7754	QSO   	LOZ	 7.06166924e+02	         0	    0.000	    0.000	2015.5000	TGT	 63	9010	0111p062	366368	  368	PSF 	 0.038073	 2.21136e+00	 2.52240e+00	 3.91047e+00	 2.02420e+01	 1.86894e+01	 1.71903e+00	 1.96082e+00	 3.03986e+00	  0.000000	 1407.7660	 11.086596703206	 0.00000e+00	  6.362183019732	 0.00000e+00	59528.21621299	59528.21621299	59528.21621299	 1.31370e+02	 2.18711e+03	 1.29305e+02	 7.67475e+03	 1.40504e+04	 3.30905e+01	 8.88602e+01	1	0	1	1	DESI J011.0865+06.3621
+  39627935723815331	011.090347959964	+06.361086205386	main   	dark  	18163	 1.04738014e+00	 2.96335596e-04	   0	 7.99274864e+03	 1.58399722e+00	 9.27988031e+00	-2.40354415e+01	 2.15647683e+01	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	7845	QSO   	LOZ	 9.40810392e+02	         0	    0.940	   -0.436	2015.5000	TGT	 63	9010	0111p062	366368	  419	PSF 	 0.038435	 5.05003e+00	 8.20102e+00	 1.01693e+01	 3.65080e+01	 5.81801e+01	 3.92616e+00	 6.37591e+00	 7.90615e+00	  1.115927	  769.1888	 11.090328082114	 0.00000e+00	  6.361086164166	 0.00000e+00	59498.29944385	59498.29944385	59498.29944385	 1.00662e+02	 1.52415e+03	 8.25008e+01	 5.44000e+03	 1.04758e+04	 2.65919e+01	 6.57591e+01	1	0	1	1	DESI J011.0903+06.3610
+  39627935723815356	011.092599065732	+06.364407555806	main   	dark  	18163	 1.05036430e+00	 3.29162131e-04	   0	 1.05213806e+04	 2.64558625e+00	 1.16302681e+02	 8.01154335e+00	-1.12672170e+02	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	 0.00000000e+00	7823	QSO   	LOZ	 1.78715418e+03	         0	    0.807	    0.536	2015.5000	TGT	 63	9010	0111p062	366368	  444	PSF 	 0.038369	 6.27729e+00	 8.74378e+00	 1.01567e+01	 3.10867e+01	 4.91994e+01	 4.88420e+00	 6.80331e+00	 7.90264e+00	 -0.693818	  970.5798	 11.092599070557	 0.00000e+00	  6.364362393499	 0.00000e+00	59524.23121290	59524.23121290	59524.23121290	 1.07693e+02	 2.00266e+03	 1.48358e+02	 6.76610e+03	 1.36297e+04	 3.14530e+01	 8.06845e+01	1	0	1	1	DESI J011.0925+06.3644
+  39627935723815518	011.105273173456	+06.358863545882	main   	dark  	18163	 9.77718027e-01	 6.77226654e-05	   0	 7.76751075e+03	 3.41764436e+01	-6.06353325e+00	-5.56511946e+00	-5.09160686e+00	-3.55441184e+00	 1.30389922e+00	-2.52156271e+00	-3.17960408e+00	 1.41749309e+00	 2.61317624e+00	7764	GALAXY	   	 6.80965901e+01	         0	    0.000	    0.000	2015.5000	TGT	  1	9010	0111p062	366368	  606	REX 	 0.039778	 3.44594e-01	 2.89609e-01	 7.67894e-01	 2.47799e-01	-1.70557e+00	 2.17619e-01	 1.82895e-01	 4.84943e-01	  0.000000	 1407.7660	 11.105268712850	 0.00000e+00	  6.358891535542	 0.00000e+00	59528.21621299	59528.21621299	59528.21621299	 1.21428e+02	 2.00899e+03	 1.14567e+02	 7.06337e+03	 1.30062e+04	 3.05684e+01	 8.21117e+01	1	0	1	1	DESI J011.1052+06.3588
+  39627941730058764	011.091614506097	+06.377569201924	main   	dark  	18163	 1.43485135e+00	 5.10196843e-05	   0	 7.51575749e+03	 2.82645403e+01	-2.23428025e+01	-1.10007080e+02	-3.55768291e+01	 8.43789480e+01	-3.00660191e+01	-2.52269014e+00	-2.44607900e+01	 5.47974590e+00	-2.24473431e+00	7786	GALAXY	   	 3.34589145e+01	         0	    0.000	    0.000	2015.5000	TGT	  1	9010	0111p065	367800	  524	REX 	 0.037587	 3.26694e-01	 4.77907e-01	 9.63969e-01	 3.91784e+00	 2.90211e+00	 2.19638e-01	 3.21299e-01	 6.48080e-01	  0.000000	 1170.2933	 11.091614713919	 0.00000e+00	  6.377601325625	 0.00000e+00	59545.17805572	59545.17805572	59545.17805572	 1.17221e+02	 2.26069e+03	 1.19720e+02	 7.38648e+03	 1.43863e+04	 3.18694e+01	 8.42975e+01	1	0	1	1	DESI J011.0916+06.3775
+

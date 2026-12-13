@@ -1,0 +1,61 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:48 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:48	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F520%2F3305&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_75203305
+#Name: J/MNRAS/520/3305
+#Title: ~100 Gravitationally confirmed lensed quasars (Lemon+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/520/3305	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/520/3305	    IVOID of underlying data collection
+#INFO	creator=Lemon C.	    First author or institution
+#INFO	cites=bibcode:2023MNRAS.520.3305L	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/520/3305	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-g8-379	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_520_3305_table1:
+#Name: J/MNRAS/520/3305/table1
+#Title: Observed targets informations and results based on spectroscopy and photometry imaging
+#Column	Name	(A10)	Name of the observed target (Name)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000) (R.A.)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000) (Dec.)	[ucd=pos.eq.dec;meta.main]
+#Column	Obs	(A5)	Selected observations with multiple Gaia detections (Selection) (1)	[ucd=meta.code]
+#Column	G1mag	(F5.2)	? First G-band mean magnitude in Vega system (GaiaG1)	[ucd=phot.mag;em.opt]
+#Column	G2mag	(F5.2)	? Second G-band mean magnitude in Vega system (GaiaG2)	[ucd=phot.mag;em.opt]
+#Column	G3mag	(F5.2)	? Third G-band mean magnitude in Vega system (GaiaG3)	[ucd=phot.mag;em.opt]
+#Column	G4mag	(F5.2)	? Fourth G-band mean magnitude in Vega system (GaiaG4)	[ucd=phot.mag;em.opt]
+#Column	Sep	(F5.2)	Angular separation (Sep.) (2)	[ucd=pos.angDistance]
+#Column	sigPM1	(F5.2)	? First PMSIG of the Gaia detections (PMSIG1) (3)	[ucd=stat.fit.goodness;pos.pm]
+#Column	sigPM2	(F5.2)	? Second PMSIG of the Gaia detections (PMSIG2) (3)	[ucd=stat.fit.goodness;pos.pm]
+#Column	sigPM3	(F5.2)	? Third PMSIG of the Gaia detections (PMSIG3) (3)	[ucd=stat.fit.goodness;pos.pm]
+#Column	n_Run	(A1)	Note on observing runs (4)	[ucd=meta.note]
+#Column	Run	(a9)	Observing run name (Run) (5)	[ucd=meta.id]
+#Column	Class	(a17)	System classifications (Classification) (6)	[ucd=src.class]
+#Column	z	(F7.4)	? First measured redshift of the system (z)	[ucd=src.redshift]
+#Column	f_z	(A2)	Flag for unsure redshift values	[ucd=meta.code]
+#Column	n_z2	(A7)	Note on z2 to indicate redshift of lens, qso, or galaxy, z2 is logically smaller than z1 for lensed quasar systems	[ucd=meta.note]
+#Column	z2	(F7.4)	? Second redshift in case of multiple objects in the system	[ucd=src.redshift]
+#Column	f_z2	(A1)	Flag for unsure redshift values	[ucd=meta.code]
+#Column	Flesch15	(I3)	Display the Half Million Quasars catalogue of Flesch et al. 2015PASA...32...10F, Cat. VII/273	[ucd=meta.ref.url]
+#Column	Flesch21	(I3)	Display the Million Quasars catalogue v7.2 of Flesch et al. 2015PASA...32...10F, Cat. VII/290	[ucd=meta.ref.url]
+#Column	DESI	(I3)	Display the DESI Legacy Imaging Surveys DR8 photometric redshifts of Duncan et al. 2022MNRAS.512.3662D, Cat. VII/292	[ucd=meta.ref.url]
+#Column	AllWISE	(I3)	Display the AllWISE of Cutri et al. 2014yCat.2328....0C, Cat. II/328	[ucd=meta.ref.url]
+#Column	PS1	(I3)	Display the PS1 survey of Chambers et al. 2016arXiv161205560C, Cat. II/349	[ucd=meta.ref.url]
+#Column	GaiaDR2	(I3)	Display Gaia DR2 sources catalogue of Gaia Collaboration 2018A&A...616A...1G, Cat. I/345	[ucd=meta.ref.url]
+Name	RAJ2000	DEJ2000	Obs	G1mag	G2mag	G3mag	G4mag	Sep	sigPM1	sigPM2	sigPM3	n_Run	Run	Class	z	f_z	n_z2	z2	f_z2	Flesch15	Flesch21	DESI	AllWISE	PS1	GaiaDR2
+ 	deg	deg	 	mag	mag	mag	mag	arcsec	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	
+----------	---------	---------	-----	-----	-----	-----	-----	-----	-----	-----	-----	-	---------	-----------------	-------	--	-------	-------	-	---	---	---	---	---	---
+J0021+1927	005.49360	+19.46460	WD,MD	20.77	19.96	     	     	 2.89	 1.05	 2.74	     	 	NOT      	proj. QSOs       	 1.0450	  	       	 1.0900	 	  0	  1	  1	  1	  1	  1
+

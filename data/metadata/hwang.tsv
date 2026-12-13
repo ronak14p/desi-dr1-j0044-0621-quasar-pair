@@ -1,0 +1,68 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:56 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:56	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F888%2F73&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_18880073
+#Name: J/ApJ/888/73
+#Title: Varstrometry of SDSS quasars with Gaia DR2 data (Hwang+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apj/888/73	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/888/73	    IVOID of underlying data collection
+#INFO	creator=Hwang H.-C.	    First author or institution
+#INFO	cites=bibcode:2020ApJ...888...73H	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/888/73	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.18880073	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-09-21	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	J_ApJ_888_73_table2:
+#Name: J/ApJ/888/73/table2
+#Title: List of genuine quasars that have significant non-zero parallaxes from Gaia DR2
+#Column	SDSS	(A18)	SDSS identifier (HHMMSS.ss+DDMMSS.s; J2000)	[ucd=meta.id;meta.main]
+#Column	m_SDSS	(I3)	2=SDSS with two Gaia matches within 1"	[ucd=meta.ref.url]
+#Column	RA_ICRS	(F19.15)	[15.5/339] Gaia DR2 barycentric right ascension (ICRS) at Ep=2015.5	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F20.16)	[-9.5/60.5] Gaia DR2 barycentric declination (ICRS) at Ep=2015.5	[ucd=pos.eq.dec;meta.main]
+#Column	plx	(F19.16)	[0.43/13.97]? Parallax	[ucd=pos.parallax.trig]
+#Column	Errplx	(F19.16)	[0.8/9.2]? Parallax divided by the error	[ucd=stat.error]
+#Column	Gaia	(A4)	Display the Gaia DR2 (I/345) data within 1"	[ucd=meta.ref.url]
+#Column	Sloan	(a5)	Display the online SDSS-DR16 data for the nearest object	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA.icrs	(F19.15)	Right ascension (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F20.16)	Declination (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+SDSS	m_SDSS	RA_ICRS	DE_ICRS	plx	Errplx	Gaia	Sloan	Simbad	NED	_RA.icrs	_DE.icrs
+ 	 	deg	deg	mas	 	 	 	 	 	deg	deg
+------------------	---	-------------------	--------------------	-------------------	-------------------	----	-----	------	---	-------------------	--------------------
+010212.54+014032.3	  1	015.552268764877960	+01.6756615654189242	 3.4926838824241826	 5.9550442695617676	Gaia	Sloan	Simbad	NED	015.552268764877958	+01.6756615654189240
+
+#Table	J_ApJ_888_73_table3:
+#Name: J/ApJ/888/73/table3
+#Title: List of genuine quasars that have significant non-zero proper motions from Gaia DR2
+#Column	SDSS	(A18)	SDSS Identifier (HHMMSS.ss+DDMMSS.s; J2000)	[ucd=meta.id;meta.main]
+#Column	m_SDSS	(I3)	2=SDSS with two Gaia matches within 1"	[ucd=meta.ref.url]
+#Column	RA_ICRS	(F19.15)	[8.2/260.8] Gaia DR2 barycentric right ascension (ICRS) at Ep=2015.5	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F20.16)	[-10.9/52.8] Gaia DR2 barycentric declination (ICRS) at Ep=2015.5	[ucd=pos.eq.dec;meta.main]
+#Column	pm	(F20.17)	[0.13/43.52]? Total proper motion	[ucd=pos.pm]
+#Column	Errpm	(F19.16)	[0.49/47.8]? Total proper motion divided by the error	[ucd=stat.error]
+#Column	Gaia	(A4)	Display the Gaia DR2 (I/345) data within 1"	[ucd=meta.ref.url]
+#Column	Sloan	(a5)	Display the online SDSS-DR16 data for the nearest object	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA.icrs	(F19.15)	Right ascension (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F20.16)	Declination (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+SDSS	m_SDSS	RA_ICRS	DE_ICRS	pm	Errpm	Gaia	Sloan	Simbad	NED	_RA.icrs	_DE.icrs
+ 	 	deg	deg	mas/yr	 	 	 	 	 	deg	deg
+------------------	---	-------------------	--------------------	--------------------	-------------------	----	-----	------	---	-------------------	--------------------
+003250.12-105357.6	  2	008.208901364766460	-10.8993572519172801	22.44346067911298093	13.9951137883888563	Gaia	Sloan	Simbad	NED	008.208901364766461	-10.8993572519172819
+

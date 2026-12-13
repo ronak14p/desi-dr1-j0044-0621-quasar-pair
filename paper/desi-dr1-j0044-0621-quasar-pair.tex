@@ -1,0 +1,220 @@
+% Compile with LuaLaTeX
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec,amsmath,booktabs,tabularx,tikz,hyperref}
+\setmainfont{Libertinus Serif}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\definecolor{sea}{HTML}{155963}
+\hypersetup{colorlinks=true,urlcolor=sea}
+\emergencystretch=3em
+\begin{document}
+{\LARGE\bfseries Two DESI quasars at z $\approx$ 1.049 behind a third quasar in the J0044+0621 field\par}
+Ronak Patel (Avon Labs) \hfill December 13, 2026
+
+\section*{Abstract}
+
+Two independently observed, spatially resolved DESI DR1 quasars have a separation of 14.41646 arcsec and a Redrock rest-frame velocity difference of 437 ± 65 km/s. At their mean redshift their projected separation is 116.70 proper kpc. \href{https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/265/46}{Chen et al. (2023)} already identified B behind the foreground quasar C. DESI DR1 adds a second spectroscopic background sightline, A at z = 1.0504. We identify A and B as a wide spectroscopic quasar pair in this projected triplet field. We found no earlier report of A–B in the searches below. Their Mg II equivalent widths differ by a factor of 2.65 and their fitted widths by 2.51. The spectra favor distinct nuclei over a simple constant-magnification double. They establish neither gravitational binding nor a definitive exclusion of lensing.
+
+\section*{Search and selection}
+
+We read all 490,648 rows of the \href{https://data.desi.lbl.gov/public/dr1/vac/dr1/qmassiron/v1.7/}{DESI DR1 qmassiron v1.7 catalog} in memory. This Mg II sample covers a subset of DR1. The initial scan returned 275 matching row pairs. Keeping the first record per TARGETID gives 488,504 distinct targets. A declination sweep and local tangent-plane approximation using the first declination yielded 698 edges with 1 $<$ θ $\le$ 15 arcsec. The scan uses the catalog's rounded coordinates and redshifts, with no wraparound correction at RA zero. Of 273 edges below 1500 km/s, 67 have neither identifier in the \href{https://github.com/astroliang/DESI\_DR1\_QP}{Jing catalog}. These counts describe the implemented search, with boundary, targeting and deblending effects.
+
+We inspected brighter systems with small velocity differences, favoring independent spectroscopy, two Gaia solutions and separation sufficient to minimize spillover. A closer candidate had an extended component without a Gaia reference. Two brighter wide pairs had redshifts within a recent DESI population analysis. The chosen system falls below the study’s redshift range. This was exploratory selection, with no prespecified single-object test. The saved edge list permits recounting without storing the full parent table. Separate request logs document the initial screening.
+
+\section*{Projected geometry}
+
+\begin{center}\begin{tikzpicture}[x=.69pt,y=-.69pt,font=\scriptsize]
+\definecolor{ink}{HTML}{536978}\draw[ink,line width=0.68pt,dashed] (190.00,17.00)--(270.54,136.57)--(404.75,98.38)--(190.00,17.00);
+\definecolor{ink}{HTML}{006D83}\draw[ink,line width=5.44pt] (186.00,17.00)--(194.00,17.00);
+\definecolor{ink}{HTML}{006D83}\node[ink] at (205,16){A};
+\definecolor{ink}{HTML}{B84A22}\draw[ink,line width=5.44pt] (266.54,136.57)--(274.54,136.57);
+\definecolor{ink}{HTML}{B84A22}\node[ink] at (285.54,135.57){B};
+\definecolor{ink}{HTML}{192633}\draw[ink,line width=5.44pt] (400.75,98.38)--(408.75,98.38);
+\definecolor{ink}{HTML}{192633}\node[ink] at (419.75,97.38){C};
+\definecolor{ink}{HTML}{192633}\node[ink] at (181,83){14.42$^{\prime\prime}$};
+\definecolor{ink}{HTML}{192633}\node[ink] at (344,137){13.95$^{\prime\prime}$};
+\definecolor{ink}{HTML}{192633}\node[ink] at (318,43){22.96$^{\prime\prime}$};
+\definecolor{ink}{HTML}{536978}\draw[ink,line width=0.68pt] (460.00,60.00)--(460.00,110.00)--(510.00,110.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (485,124){5 arcsec};
+\definecolor{ink}{HTML}{192633}\node[ink] at (460,46){N};
+\definecolor{ink}{HTML}{192633}\node[ink] at (444,110){E};\end{tikzpicture}\end{center}
+
+{\small Figure 1. DESI target positions relative to A in arcseconds. East is left and north is up. The foreground quasar C lies at z = 0.80343. The lines mark angular separations only.\par}
+
+\section*{Astrometry, photometry and redshifts}
+
+\href{https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/181/18163/}{DESI iron main dark pixel 18163} supplies all three Redrock fits. A and B throughout denote northeast and southwest. Table 1 gives DESI target positions in degrees.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Quantity & A & B\\\midrule
+TARGETID & 39627935723815356 & 39627935723815331\\
+RA & 11.092599066 & 11.090347960\\
+Dec & +6.364407556 & +6.361086205\\
+z & 1.05036430 ± 0.00032916 & 1.04738014 ± 0.00029634\\
+SPECTYPE / ZWARN & QSO / 0 & QSO / 0\\
+Δχ² & 1787.15 & 940.81\\
+Night / exposure / fiber & 20211105 / 107537 / 3422 & 20211010 / 103671 / 4186\\
+Gaia DR3 source & 2556240117966832896 & 2556240117967056000\\
+Parallax (mas) & −0.694 ± 0.670 & 1.116 ± 0.739\\
+μα* (mas/yr) & 0.807 ± 0.787 & 0.940 ± 1.117\\
+μδ (mas/yr) & 0.536 ± 0.707 & −0.436 ± 0.792\\
+RUWE & 1.009 & 0.990\\
+Legacy DR10 object / type & 449 PSF & 423 PSF\\
+g, r, i, z (nanomaggies) & 6.277, 8.743, 8.399, 10.159 & 5.049, 8.202, 10.097, 10.171\\
+W1, W2 (Legacy nanomaggies) & 32.142, 49.527 & 35.778, 56.939\\
+AllWISE W1, W2 (Vega mag) & 15.803, 14.737 & 15.751, 14.678\\
+\bottomrule\end{tabularx}}\par
+
+Each Gaia parameter individually lies within 1.52 standard errors of zero. Gaia astrometry alone cannot establish source class. Both \href{https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/011/tractor-0111p062.fits}{Legacy DR10 brick 0111p062} maskbits are zero. No extended Tractor component lies within 5 arcsec of the midpoint. PSF object 433 nearby is red and could affect infrared deblending. No image subtraction, cluster mass reconstruction or Euclid imaging test was performed. The observations use different nights, exposures and fibers, excluding mutual same-exposure electronic crosstalk. A separation of roughly ten DESI fiber diameters and comparable optical brightness strongly disfavor one object dominating both spectra by seeing spillover. No instrument scattering kernel was fitted.
+
+\section*{Projected distance and velocity}
+
+\[D_A=\frac{c}{H_0(1+\bar z)}\int_0^{\bar z}\frac{dz}{\sqrt{0.3(1+z)^3+0.7}},\qquad \Delta v=\frac{c(z_A-z_B)}{1+\bar z}\]
+
+The great-circle PA from A to B is 213.964° east of north. We adopt flat ΛCDM with $H_0$ = 70 km/s/Mpc and Ωm = 0.30. At the mean redshift we obtain $D_A$ = 1669.719 Mpc and $R_p$ = θ$D_A$ = 116.70 proper kpc. The Planck18 values (67.4, 0.315) in the same matter-plus-Λ approximation give 120.11 proper kpc. Independent formal errors propagate with derivative magnitudes c(1+$z_{other}$)/(1+$\bar z$)². The uncertainty excludes broad-line template systematics.
+
+\section*{Emission-line profiles}
+
+The saved coadds retain wavelength, flux, inverse variance and mask in all three arms. We join blue to red at 5780 Å and require both targets to have valid unmasked pixels. For laboratory anchors 1908.73 and 2798.75 Å multiplied by 1 + $\bar z$ from Redrock we subtract a straight line through mean sideband fluxes at offsets −155 to −95 and +95 to +155 Å. Within ±68 Å we take the signed first moment and integrate at 0.8 Å sampling. We propagate diagonal pixel variances and the two shared sideband means by linearization. Equivalent widths use the midpoint continuum and divide by 1 + $\bar z$. Correlation is zero-lag Pearson r of consecutive ten-pixel mean residuals, dropping the incomplete bin.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Measurement & C III] blend & Mg II\\\midrule
+Centroid A (Å) & 3898.72 ± 2.22 & 5742.05 ± 5.47\\
+Centroid B (Å) & 3898.71 ± 2.75 & 5739.44 ± 3.80\\
+Integrated flux A & 218.6 ± 17.7 & 74.0 ± 10.9\\
+Integrated flux B & 184.4 ± 19.1 & 106.2 ± 11.1\\
+Flux ratio B/A & 0.844 & 1.436\\
+Rest EW A, B (Å) & 16.08, 27.80 & 8.71, 23.11\\
+Pearson r & 0.879 & 0.313\\
+\bottomrule\end{tabularx}}\par
+
+{\small Table 2. Integrated fluxes in $10^{-17}$ erg/s/cm². The equivalent widths use the rest frame.\par}
+
+\begin{center}\begin{tikzpicture}[x=.69pt,y=-.69pt,font=\scriptsize]
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (31.00,143.00)--(303.00,143.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (16,143.0){0};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (31.00,117.00)--(303.00,117.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (16,117.0){4};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (31.00,91.00)--(303.00,91.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (16,91.0){8};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (31.00,65.00)--(303.00,65.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (16,65.0){12};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (31.00,39.00)--(303.00,39.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (16,39.0){16};
+\definecolor{ink}{HTML}{192633}\node[ink] at (31,155){3820};
+\definecolor{ink}{HTML}{192633}\node[ink] at (99,155){3860};
+\definecolor{ink}{HTML}{192633}\node[ink] at (167,155){3900};
+\definecolor{ink}{HTML}{192633}\node[ink] at (235,155){3940};
+\definecolor{ink}{HTML}{192633}\node[ink] at (303,155){3980};
+\definecolor{ink}{HTML}{192633}\node[ink] at (79,14){C III]};
+\definecolor{ink}{HTML}{006D83}\draw[ink,line width=1.36pt] (179.00,14.00)--(202.00,14.00);
+\definecolor{ink}{HTML}{006D83}\node[ink] at (214,14){A};
+\definecolor{ink}{HTML}{006D83}\draw[ink,line width=1.1560000000000001pt] (34.40,88.37)--(41.20,92.39)--(48.00,93.51)--(54.80,96.81)--(61.60,92.34)--(68.40,88.58)--(75.20,88.23)--(82.00,93.01)--(88.80,93.27)--(95.60,88.50)--(102.40,88.34)--(109.20,87.64)--(116.00,82.52)--(122.80,83.43)--(129.60,84.87)--(136.40,82.00)--(143.20,81.05)--(150.00,76.28)--(156.80,87.42)--(163.60,72.02)--(170.40,76.44)--(177.20,79.76)--(184.00,86.27)--(190.80,87.69)--(197.60,89.86)--(204.40,83.70)--(211.20,85.17)--(218.00,92.93)--(224.80,96.42)--(231.60,99.93)--(238.40,98.93)--(245.20,93.69)--(252.00,97.45)--(258.80,95.95)--(265.60,102.00)--(272.40,99.15)--(279.20,96.43)--(286.00,98.09)--(292.80,98.01)--(299.60,94.78);
+\definecolor{ink}{HTML}{B84A22}\draw[ink,line width=1.36pt] (239.00,14.00)--(262.00,14.00);
+\definecolor{ink}{HTML}{B84A22}\node[ink] at (274,14){B};
+\definecolor{ink}{HTML}{B84A22}\draw[ink,line width=1.1560000000000001pt] (34.40,116.05)--(41.20,125.50)--(48.00,118.26)--(54.80,118.76)--(61.60,125.45)--(68.40,122.94)--(75.20,113.41)--(82.00,116.88)--(88.80,111.12)--(95.60,110.60)--(102.40,108.96)--(109.20,112.83)--(116.00,109.98)--(122.80,105.83)--(129.60,114.46)--(136.40,111.74)--(143.20,106.48)--(150.00,103.25)--(156.80,110.81)--(163.60,103.70)--(170.40,106.85)--(177.20,103.33)--(184.00,100.73)--(190.80,112.25)--(197.60,112.50)--(204.40,108.74)--(211.20,115.08)--(218.00,118.49)--(224.80,117.03)--(231.60,115.68)--(238.40,117.69)--(245.20,121.49)--(252.00,118.49)--(258.80,122.78)--(265.60,114.44)--(272.40,125.26)--(279.20,120.58)--(286.00,115.85)--(292.80,120.96)--(299.60,117.64);
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (347.00,143.00)--(619.00,143.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (332,143.0){0};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (347.00,117.00)--(619.00,117.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (332,117.0){4};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (347.00,91.00)--(619.00,91.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (332,91.0){8};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (347.00,65.00)--(619.00,65.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (332,65.0){12};
+\definecolor{ink}{HTML}{C7D3D5}\draw[ink,line width=0.544pt] (347.00,39.00)--(619.00,39.00);
+\definecolor{ink}{HTML}{192633}\node[ink] at (332,39.0){16};
+\definecolor{ink}{HTML}{192633}\node[ink] at (347,155){5660};
+\definecolor{ink}{HTML}{192633}\node[ink] at (415,155){5700};
+\definecolor{ink}{HTML}{192633}\node[ink] at (483,155){5740};
+\definecolor{ink}{HTML}{192633}\node[ink] at (551,155){5780};
+\definecolor{ink}{HTML}{192633}\node[ink] at (619,155){5820};
+\definecolor{ink}{HTML}{192633}\node[ink] at (395,14){Mg II};
+\definecolor{ink}{HTML}{536978}\draw[ink,line width=0.68pt,dashed] (551.00,27.00)--(551.00,143.00);
+\definecolor{ink}{HTML}{006D83}\draw[ink,line width=1.36pt] (495.00,14.00)--(518.00,14.00);
+\definecolor{ink}{HTML}{006D83}\node[ink] at (530,14){A};
+\definecolor{ink}{HTML}{006D83}\draw[ink,line width=1.1560000000000001pt] (350.40,114.24)--(357.20,114.59)--(364.00,112.48)--(370.80,113.81)--(377.60,111.17)--(384.40,112.64)--(391.20,112.51)--(398.00,112.81)--(404.80,109.74)--(411.60,107.47)--(418.40,109.95)--(425.20,108.11)--(432.00,128.28)--(438.80,127.06)--(445.60,107.54)--(452.40,108.34)--(459.20,130.76)--(466.00,115.92)--(472.80,107.85)--(479.60,112.25)--(486.40,108.65)--(493.20,106.35)--(500.00,112.09)--(506.80,108.24)--(513.60,109.85)--(520.40,109.63)--(527.20,110.19)--(534.00,110.39)--(540.80,111.29)--(547.60,112.90)--(554.40,113.52)--(561.20,110.22)--(568.00,111.86)--(574.80,112.50)--(581.60,114.93)--(588.40,115.75)--(595.20,120.33)--(602.00,110.99)--(608.80,115.69)--(615.60,116.71);
+\definecolor{ink}{HTML}{B84A22}\draw[ink,line width=1.36pt] (555.00,14.00)--(578.00,14.00);
+\definecolor{ink}{HTML}{B84A22}\node[ink] at (590,14){B};
+\definecolor{ink}{HTML}{B84A22}\draw[ink,line width=1.1560000000000001pt] (350.40,124.29)--(357.20,128.62)--(364.00,128.66)--(370.80,126.80)--(377.60,127.06)--(384.40,124.88)--(391.20,125.44)--(398.00,123.41)--(404.80,125.97)--(411.60,122.19)--(418.40,123.86)--(425.20,125.66)--(432.00,124.79)--(438.80,126.68)--(445.60,123.99)--(452.40,117.43)--(459.20,120.87)--(466.00,118.73)--(472.80,117.17)--(479.60,118.71)--(486.40,119.59)--(493.20,116.18)--(500.00,121.90)--(506.80,121.15)--(513.60,125.69)--(520.40,121.08)--(527.20,121.07)--(534.00,124.91)--(540.80,126.81)--(547.60,125.88)--(554.40,124.37)--(561.20,119.69)--(568.00,120.90)--(574.80,133.71)--(581.60,121.18)--(588.40,125.05)--(595.20,123.36)--(602.00,128.28)--(608.80,123.79)--(615.60,127.12);
+\definecolor{ink}{HTML}{192633}\node[ink] at (320,174){Observed wavelength (Å)};\end{tikzpicture}\end{center}
+
+{\small Figure 2. Observed DESI flux density in units of $10^{-17}$ erg/s/cm²/Å, averaged in 4 Å bins with shared valid pixels. The dashed vertical line marks the arm splice. No continuum has been removed.\par}
+
+The respective differential centroids imply 0 ± 272 and 136 ± 348 km/s. These broad blends cannot independently confirm the catalog velocity offset. Neither C IV nor Hβ nor [O III] falls inside the coadd coverage. Changing the sideband inner offset to 80, 110 or 125 Å while retaining 60 Å width gives B/A ranges 0.844–0.942 and 1.289–1.436 including baseline. The Mg II window crosses the arm splice. Calibration, Fe emission, line asymmetry and pixel covariance limit interpretation.
+
+The Mg II fits in \texttt{VAC\_BHmass\_338\_v1.7.fits} give \texttt{FWHM\_FSF} = 10,093.08 km/s for A and 4,023.06 km/s for B. The 2.51-fold difference is independent of an overall flux scaling and strengthens the case for two distinct broad-line regions. The fits use the same spectra as our moments. Blending and continuum modeling can bias fitted widths, especially for the weaker line in A.
+
+\section*{Continuum ratios and target selection}
+
+The single-epoch DESI B/A mean flux ratios in 200 Å windows centered at 4100, 5300, 6800 and 8800 Å are 0.514, 0.554, 0.570 and 0.713 on shared unmasked pixels with positive inverse variance. Legacy DR10 g, r, i, z ratios are 0.804, 0.938, 1.202 and 1.001. Gaia finds B brighter in mean G (20.254 versus 20.365). Both background targets carry \texttt{SCND\_TARGET} bit 35 (\texttt{WISE\_VAR\_QSO}), while C carries bit 26 (\texttt{PSF\_OUT\_DARK}) in the \href{https://github.com/desihub/desitarget/blob/main/py/desitarget/data/targetmask.yaml}{DESI mask}. Selection for variability is not a measurement of the change between epochs. Different passbands, line contributions, aperture losses and calibration also affect this comparison. A single magnification ratio cannot explain all the data. Differential extinction, microlensing and intrinsic variability sampled at a lens delay remain possible. Deep imaging and resolved narrow-line spectroscopy would test these alternatives.
+
+\section*{Luminosity at 3000 Å}
+
+For a direct spectral estimate we average valid R-arm flux densities within ±50 observed Å of λobs = 3000(1+z) Å for each target. The luminosity relation below gives λLλ = 12.81 and 7.43 × $10^{44}$ erg/s. For B, \href{https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/249/17}{Rakshit et al. (2020)} give SDSS log L3000 = 44.8507, or 7.09 × $10^{44}$ erg/s. The direct values exceed the FastSpecFit \texttt{L3000\_FSF} continuum estimates (4.42, 3.88 × $10^{44}$ erg/s) by factors of 2.90 and 1.91. The window retains blended emission and any residual calibration structure that a continuum decomposition can separate or rescale. We have not isolated the cause of the discrepancy. The illustrative bolometric values above depend on the chosen estimator.
+
+\[\lambda L_\lambda=4\pi D_L^2\lambda_{\rm obs}\langle f_\lambda\rangle,\quad D_L=(1+z)^2D_A\]
+
+The catalog L3000\_FSF values of 4.42 and 3.88 in units of $10^{44}$ erg/s give illustrative isotropic luminosities of 2.28 and 2.00 × $10^{45}$ erg/s using a \href{https://academic.oup.com/mnras/article/521/3/3682/7068097}{fixed correction of 5.15}. No extinction or magnification correction was added.
+
+\section*{Foreground sightlines}
+
+Chen et al. (2023, \emph{ApJS} \textbf{265}, 46, \texttt{2023ApJS..265...46C}), \emph{The Study of the Circumgalactic Medium with Quasar Pairs}, list C and B as \textbf{Pair 2857} in Table 1, with zC = 0.8029, log Lbol = 44.867 and Dist = 104.6 kpc. They report no Mg II CGM absorption along B. Both doublet EW fields are blank, with errors of 0.24 Å each. The archived Table 2 labels B \textbf{2855}, with zB = 1.0470, the same distance, blank EWs and errors of 0.18 Å each. We use the explicit foreground and background SDSS names in Table 1 to identify the pair.
+
+DESI adds A as a second background quasar 22.96$^{\prime\prime}$ (172.7 proper kpc) from C. A–B spans 14.42$^{\prime\prime}$, 116.70 proper kpc and 437 ± 65 km/s. The three redshifts establish a spectroscopically confirmed \textbf{projected} triplet field. C is well separated in redshift from the candidate physical pair.
+
+C, DESI 39627935723815280 at (11.086597265°, +6.362147098°), z = 0.80343114 ± 0.00014239, is 22.96 and 13.95 arcsec from A and B. This is a projection. For Mg II λλ2796.35,2803.53 at its catalog redshift we use ±3 Å observed windows with mean continuum 20–35 Å away on either side. Rest-frame absorption equivalent widths are −0.061 ± 0.143 and −0.203 ± 0.145 Å for A, +0.214 ± 0.270 and +0.215 ± 0.275 Å for B. No significant detection follows. These windows do not constrain arbitrary velocity shifts.
+
+\section*{Chance alignments}
+
+We hold the 698 angular edges fixed and permute rounded redshifts without replacement. For N targets, let $n_i$ count targets at z = i/1000. Summing over ordered bins compatible with velocity threshold v gives the exact expected count.
+
+\[E[K_{\le v}]=\frac{698}{N(N-1)}\sum_{i,j\, :\, |\Delta v_{ij}|\le v} n_i(n_j-\delta_{ij})\]
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Threshold (km/s) & Expected & Observed & Probability per edge\\\midrule
+$\le$437 & 4.747 & 196 & 0.00680\\
+$\le$600 & 6.513 & 224 & 0.00933\\
+$\le$1500 & 16.231 & 273 & 0.02325\\
+\bottomrule\end{tabularx}}\par
+
+{\small Table 3. The first threshold rounds the measured A–B offset and was chosen after selection. The angular distribution is fixed, but redshifts must be exchangeable across fields. Fiber assignment, correlated structures, repeat deblends and lenses complicate this assumption. Several chance matches are expected. Neither the excess nor a single-edge probability gives a posterior probability for A–B.\par}
+
+\section*{Catalog history}
+
+The Harvard SIMBAD \texttt{basic}–\texttt{has\_ref}–\texttt{ref} join returned seven references for B and three for C, including Chen et al. (2023) for both. Table 4 distinguishes individual catalog entries from pair identifications. All three have AllWISE, Legacy DR10 and DESI DR1 (V/161) entries.
+
+{\small\begin{tabularx}{\linewidth}{@{}p{.13\linewidth}XX@{}}\toprule
+Object & Spectroscopy and identifiers & Other catalog entries\\\midrule
+A, NE & WISEA J004422.17+062151.5 in NED without z. No SIMBAD, SDSS DR16Q or Milliquas v8 counterpart found. DESI DR1 gives the only spectroscopic redshift located. & Richards+15 (photometric z = 0.98), Assef+18 WISE AGN, Hughes+22 (pQSO $\approx$ 0.99993), Gaia DR3 qsocand (pQSO = 0.973, discrepant z = 1.769), LQAC-6 87226 (AGN, blank z), CatNorth, CatGlobe, Legacy 449.\\
+B, SW & SDSS J004421.68+062139.9, DR10Q/12Q/14Q/16Q, plate/MJD/fiber 4419/55867/916, z = 1.0470. Milliquas v8, NED z = 1.0471599, Chen+18 (2018ApJS..235...11C), Rakshit+20 and Chen+23. & Richards+15, Assef+18, Hughes+22 (pQSO $\approx$ 0.99993), Gaia DR3 qsocand (discrepant z = 0.165), Wu+23, LQAC-6 87196, CatNorth, CatGlobe, Legacy 423.\\
+C, foreground & SDSS J004420.78+062143.7, DR16Q 8750/58401/820 (z = 0.803531) and 11054/58424/452, Milliquas v8, Huang+23 (2023ApJS..264...52H), Chen+23. & WISEA J004420.75+062143.5, Richards+15 (photometric z = 0.77), LQAC-6 87174, Legacy 371. No Gaia DR3 counterpart found.\\
+\bottomrule\end{tabularx}}\par
+
+The archived VizieR sources include Richards J/ApJS/219/39, Assef J/ApJS/234/23, Hughes J/A+A/668/A99, Gaia I/356/qsocand, Wu J/other/RAA/23.B5006, LQAC-6 J/A+A/683/A112, CatNorth J/ApJS/271/54 and CatGlobe J/ApJS/279/54. We found no pre-DESI spectroscopic redshift for A. On that chronology, spectroscopic compilations predating DR1 (2025), including Findlay+18 QPQ10 and Shen+23, could not have paired A and B using the public spectroscopy identified here. This inference does not exclude earlier imaging selections or unindexed spectra.
+
+\section*{Pair and lens searches}
+
+\href{https://arxiv.org/abs/2505.03103}{Jing et al. (2025)} apply $r_p$ $\le$ 110 kpc. Neither TARGETID occurs in 1,842 pair rows across 1,820 unique \texttt{System} IDs (maximum $r_p$ = 109.927 kpc). The nearest component is 1,296.33$^{\prime\prime}$ by great-circle distance from our fixed cone center (11.09147°, +6.36275°). \href{https://arxiv.org/abs/2611.34350}{The wider DESI protocluster study} requires mean z $\ge$ 1.2.
+
+Harvard VizieR cones of radius 60$^{\prime\prime}$ around that center returned no rows for Hennawi (J/AJ/131/1, J/ApJ/719/1672), Myers (J/ApJ/658/99, J/ApJ/678/635), SQLS (J/AJ/143/119), Prochaska (J/ApJ/776/136, J/ApJ/762/L19), Lusso (J/ApJ/860/41), Hwang (J/ApJ/888/73), GraL (J/ApJ/921/42), VODKA (J/ApJ/925/162), Lemon (J/MNRAS/520/3305), Dawes (J/ApJS/269/61) or CURLING III (J/A+A/710/A180). Both A and B appear individually in CatNorth. Among 32,838 \href{https://github.com/lenscat/lenscat}{lenscat} entries the nearest is DESI-010.6538+06.4137 at 1,576.43$^{\prime\prime}$. No cataloged lens in that snapshot coincides with the pair.
+
+\section*{Survey footprints}
+
+J0044+0621 lies at Galactic (l, b) = (119.75°, −56.46°) at A, in the Eastern Galactic Hemisphere. It is strictly outside the Western Galactic Hemisphere footprint of \href{https://erosita.mpe.mpg.de/dr1/}{eROSITA-DE DR1} (J/A+A/682/A34) and outside the three \href{https://euclid.esac.esa.int/dr/q1/expsup/master.html}{Euclid Q1 deep fields} (II/388). Neither empty cone constrains the sources. FIRST and VLASS supplied no local counterpart in the saved queries. We infer no flux limits.
+
+\section*{Interpretation}
+
+The catalog checks and the independent AI reviewer’s coordinate, name and identifier searches support a new identification of the wide spectroscopic A–B pair within the literature searched. Indexing, sample selection and unpublished work limit any absolute priority claim.
+
+The width and equivalent-width differences favor two broad-line regions. A systemic velocity measurement from narrow lines and a deep search for intervening mass would help distinguish a physical association, a chance projection and a more complex lens configuration.
+
+\section*{Data and reproducibility}
+
+The accompanying archive contains the DESI spectral arrays, reduced catalog records, sky graph, retrieval hashes and two Python reductions. The offline checks use these extracts. They do not repeat the original FITS extraction. Catalog identifiers and links above specify the input surveys.
+
+\section*{AI assistance and review}
+
+AI tools assisted the analysis, code development and manuscript preparation. A separate AI model (Gemini) reviewed the analysis in two rounds, including coordinate and identifier searches. The second review reported no remaining blockers. This process does not constitute independent observations or human journal peer review.
+
+\end{document}

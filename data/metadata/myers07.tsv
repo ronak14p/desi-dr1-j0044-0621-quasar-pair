@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:55 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:55	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F658%2F99&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_16580099
+#Name: J/ApJ/658/99
+#Title: Pairs of QSO in SDSS-DR4 (Myers+, 2007)
+#INFO	ivoid=ivo://cds.vizier/j/apj/658/99	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/658/99	    IVOID of underlying data collection
+#INFO	creator=Myers A.D.	    First author or institution
+#INFO	cites=bibcode:2007ApJ...658...99M	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2007	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/658/99	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.16580099	    Dataset identifier that can be used for citation
+#INFO	publication_date=2009-02-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_658_99_table1:
+#Name: J/ApJ/658/99/table1
+#Title: Quasar pairs in the DR4 KDE catalog with separations <0.1'
+#Column	SDSS1	(a19)	First component of Quasar pair name, JHHMMSS.ss+DDMMSS.s	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(A11)	Pair1 Hour of Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Pair1 Degree of Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	gmag1	(F5.2)	Pair1 SDSS g band magnitude (1)	[ucd=phot.mag;em.opt.B]
+#Column	zph1m	(F6.3)	Pair1 photometric redshift range midpoint	[ucd=src.redshift.phot]
+#Column	gmag2	(F5.2)	Pair2 SDSS g band magnitude (1)	[ucd=phot.mag;em.opt.B]
+#Column	zph2m	(F6.3)	Pair2 photometric redshift range midpoint	[ucd=src.redshift.phot]
+#Column	Delta	(F5.2)	Angular separation of Quasar pair	[ucd=pos.angDistance]
+#Column	f_Delta	(A1)	[*] Objects in high absorption regions (Ag>21) have a higher probability of being stars.	[ucd=meta.code]
+#Column	SDSS	(A4)	Display the SDSS data for the pair (from SDSS-DR6)	[ucd=meta.ref.url]
+SDSS1	RAJ2000	DEJ2000	gmag1	zph1m	gmag2	zph2m	Delta	f_Delta	SDSS
+ 	"h:m:s"	"d:m:s"	 	 	 	 	arcsec	 	
+-------------------	-----------	-----------	-----	------	-----	------	-----	-	----
+J024037.34-070626.3	02 40 37.35	-07 06 26.3	20.51	 1.875	20.98	 1.575	 4.30	 	SDSS
+

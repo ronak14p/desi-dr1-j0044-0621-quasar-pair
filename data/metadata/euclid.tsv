@@ -1,0 +1,53 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:58:02 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:58:02	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F388&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=269.500000+63.500000,rm=2.	
+#Constraint -out.max=1
+
+#RESOURCE=yCat_2388
+#Name: II/388
+#Title: Euclid final merged catalog. Q1 data release (Euclid Coll., 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/388	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/388	    IVOID of underlying data collection
+#INFO	creator=Euclid Collaboration	    First author or institution
+#INFO	cites=bibcode:2025A&A...697A...1E	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/388	    Dataset landing page
+#INFO	publication_date=2025-07-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_388_mer1:
+#Name: II/388/mer1
+#Title: Euclid final merged catalog
+#Column	ObjectId	(I19)	Euclid unique source identifier (OBJECT_ID)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F15.11)	Source barycenter right ascension (J2000) (SExtractor ALPHA_J2000) (RIGHT_ASCENSION)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Source barycenter declination (J2000) (SExtractor DELTA_J2000) (DECLINATION)	[ucd=pos.eq.dec;meta.main]
+#Column	FluxVis4	(D12.5)	? VIS band source aperture photometry flux (4 FWHM diameter) on PSF-matched images (FLUX_VIS_4FWHM_APER)	[ucd=phot.flux.density;em.opt]
+#Column	FluxY4	(D12.5)	? NIR Y band source aperture photometry flux (4 FWHM diameter) on PSF-matched images (FLUX_Y_4FWHM_APER)	[ucd=phot.flux.density;em.IR.J]
+#Column	FluxJ4	(D12.5)	? NIR J band source aperture photometry flux (4 FWHM diameter) on PSF-matched images (FLUX_J_4FWHM_APER)	[ucd=phot.flux.density;em.IR.J]
+#Column	FluxNIR4	(D12.5)	? NIR stack band source aperture photometry flux (4 FWHM diameter) on PSF-matched images (FLUX_NIR_STACK_4FWHM_APER)	[ucd=phot.flux.density;em.IR]
+#Column	FluxSeg	(D12.5)	VIS or NIR stack band source segmented area flux (FLUX_SEGMENTATION)	[ucd=phot.flux.density]
+#Column	FluxDetTot	(D12.5)	? VIS or NIR stack band source total flux error (Kron aperture) (FLUX_DETECTION_TOTAL)	[ucd=phot.flux.density]
+#Column	muMax	(F9.6)	? Peak surface brightness above the background in the detection band (directly from SExtractor) (MU_MAX)	[ucd=phot.mag.sb]
+#Column	Diffmu	(F10.6)	? The difference between MU_MAX and MAG_STARGAL_SEP; valid even for NIR-only sources (MUMAX_MINUS_MAG)	[ucd=phot.mag.sb]
+#Column	SegArea	(I8)	Isophotal area of the source above the analysis threshold (SExtractor ISOAREA_IMAGE) (SEGMENTATION_AREA)	[ucd=phys.angSize]
+#Column	amaj	(D12.5)	Semi-major axis of the source (from Asterism) (SEMIMAJOR_AXIS)	[ucd=phys.angSize;src]
+#Column	PA	(F6.2)	[-90/90] Position angle (CCW/x) of the source (SExtractor THETA_IMAGE) (POSITION_ANGLE)	[ucd=pos.posAng]
+#Column	Ell	(D12.5)	A parametrization of how stretched an object is in the detection band (ELLIPTICITY) (3)	[ucd=src.ellipticity]
+#Column	FWHM	(F9.6)	FWHM (in arcsec) used in a-phot to compute colors (FWHM) (4)	[ucd=phys.angSize]
+#Column	E(B-V)	(F9.6)	Estimated galactic E(B-V) at the source centroid according to the reference Planck map (GAL_EBV)	[ucd=phot.color;em.opt.B;em.opt.V]
+ObjectId	RAJ2000	DEJ2000	FluxVis4	FluxY4	FluxJ4	FluxNIR4	FluxSeg	FluxDetTot	muMax	Diffmu	SegArea	amaj	PA	Ell	FWHM	E(B-V)
+ 	deg	deg	uJy	uJy	uJy	uJy	uJy	uJy	mag/arcsec2	mag/arcsec2	pix	pix	deg	 	arcsec	mag
+-------------------	---------------	---------------	------------	------------	------------	------------	------------	------------	---------	----------	--------	------------	------	------------	---------	---------
+2694813611634692196	269.48136115856	+63.46921966885	-1.39497e-02	            	            	            	 3.62161e-01	 5.34316e-01	22.228153	 -2.352350	      48	 1.83779e+00	-76.90	 3.14389e-01	 1.188796	 0.045485
+

@@ -1,0 +1,75 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:58	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F234%2F23&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22340023
+#Name: J/ApJS/234/23
+#Title: The WISE AGN candidates catalogs (Assef+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/234/23	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/234/23	    IVOID of underlying data collection
+#INFO	creator=Assef R.J.	    First author or institution
+#INFO	cites=bibcode:2018ApJS..234...23A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/234/23	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22340023	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-10-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_234_23_r90cat:
+#Name: J/ApJS/234/23/r90cat
+#Title: R90 final AGN candidates catalog (table 1)
+#Column	WISEA	(A19)	AllWISE designation (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	W1mag	(F6.3)	[8/21.7] WISE W1 (3.4um) magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	[0.01/0.6]? W1mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	[7/17.7] WISE W2 (4.2um) magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	[0.008/0.3] W2mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	[1.2/17.3]? WISE W3 (12um) magnitude	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	[0.006/0.6]? W3mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	[-3.2/10.5]? WISE W4 (22um) magnitude	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	[0.003/0.6]? W4mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	MS	(I1)	[0/1] Moon-SAA flag (1)	[ucd=meta.code]
+#Column	SigPix	(I4)	[5/2497]? {Sigma}_pix_ value; only for the final catalogs (2)	[ucd=src.density]
+WISEA	RAJ2000	DEJ2000	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	MS	SigPix
+ 	deg	deg	mag	mag	mag	mag	mag	mag	mag	mag	 	deg-2
+-------------------	-----------	-----------	------	------	------	------	------	------	------	------	-	----
+J004421.68+062139.8	011.0903430	+06.3610779	15.751	 0.054	14.678	 0.076	11.474	 0.317	 7.454	      	0	 152
+J004422.17+062151.5	011.0924008	+06.3643177	15.803	 0.054	14.737	 0.078	11.767	 0.407	 7.855	      	0	 152
+
+
+#Table	J_ApJS_234_23_c75cat:
+#Name: J/ApJS/234/23/c75cat
+#Title: C75 final AGN candidates catalog (table 2)
+#Column	WISEA	(A19)	AllWISE designation (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	W1mag	(F6.3)	[8/21.7] WISE W1 (3.4um) magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	[0.01/0.6]? W1mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	[7/17.7] WISE W2 (4.2um) magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	[0.008/0.3] W2mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	[1.2/17.3]? WISE W3 (12um) magnitude	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	[0.006/0.6]? W3mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	[-3.2/10.5]? WISE W4 (22um) magnitude	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	[0.003/0.6]? W4mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	MS	(I1)	[0/1] Moon-SAA flag (1)	[ucd=meta.code]
+#Column	SigPix	(I4)	[5/2497]? {Sigma}_pix_ value; only for the final catalogs (2)	[ucd=src.density]
+WISEA	RAJ2000	DEJ2000	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	MS	SigPix
+ 	deg	deg	mag	mag	mag	mag	mag	mag	mag	mag	 	deg-2
+-------------------	-----------	-----------	------	------	------	------	------	------	------	------	-	----
+J004421.68+062139.8	011.0903430	+06.3610779	15.751	 0.054	14.678	 0.076	11.474	 0.317	 7.454	      	0	 372
+J004422.17+062151.5	011.0924008	+06.3643177	15.803	 0.054	14.737	 0.078	11.767	 0.407	 7.855	      	0	 372
+

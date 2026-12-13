@@ -1,0 +1,81 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:54 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:54	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F265%2F46&-c=11.09147+%2B6.36275&-c.rs=60	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=011.091470+06.362750,rs=60.	
+#Constraint -c.rs=60
+
+#RESOURCE=yCat_22650046
+#Name: J/ApJS/265/46
+#Title: SDSS DR16Q QSO pairs with MgII abs. line analysis (Chen+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/265/46	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/265/46	    IVOID of underlying data collection
+#INFO	creator=Chen Z.-F.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..265...46C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/265/46	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22650046	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-11-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_265_46_table1:
+#Name: J/ApJS/265/46/table1
+#Title: The properties of the quasar pairs and the line of sight (LOS) MgII absorption lines
+#Column	Pair	(I5)	[1/10033] Pair identifier	[ucd=meta.id]
+#Column	fSDSS	(A18)	Foreground SDSS identifier	[ucd=meta.id.assoc]
+#Column	Plate	(I5)	[273/11704] SDSS Plate identifier	[ucd=meta.id;instr.plate]
+#Column	MJD	(I5)	[51609/58543] SDSS Modified Julian Date of observation	[ucd=time.epoch]
+#Column	Fiber	(I4)	[1/1000] SDSS Fiber identifier	[ucd=meta.note]
+#Column	zEm	(F7.4)	[0.4/2.51] Redshift from emission lines	[ucd=src.redshift;pos.heliocentric]
+#Column	logLBol	(F6.3)	[44.22/47.56] log bolometric luminosity	[ucd=phys.luminosity]
+#Column	Dist	(F5.1)	[20/500] Distance	[ucd=pos.distance]
+#Column	zAbs	(F7.4)	[0.4/2.3]? Redshift from absorption lines (G1)	[ucd=src.redshift;pos.heliocentric]
+#Column	EW2798	(F5.2)	[0.14/9]? MgII2798{AA} equivalent width; Angstroms (G1)	[ucd=spect.line.eqWidth]
+#Column	e_EW2798	(F5.2)	[0.02/1.4] 1{sigma} uncertainty in EW2798 (G1)	[ucd=stat.error]
+#Column	EW2803	(F5.2)	[0.08/6.9]? MgII2803{AA} equivalent width; Angstroms (G1)	[ucd=spect.line.eqWidth]
+#Column	e_EW2803	(F5.2)	[0.02/1.4] 1{sigma} uncertainty in EW2803 (G1)	[ucd=stat.error]
+#Column	bSDSS	(A18)	Background SDSS identifier	[ucd=meta.id;meta.main]
+#Column	Sp	(A2)	Interactive DR16 spectrum from SDSS	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from foreground SDSS identifiers (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from foreground SDSS identifiers (declination part)	[ucd=pos.eq.dec;meta.main]
+Pair	fSDSS	Plate	MJD	Fiber	zEm	logLBol	Dist	zAbs	EW2798	e_EW2798	EW2803	e_EW2803	bSDSS	Sp	SimbadName	NED	_RA	_DE
+ 	 	 	d	 	 	[10-7W]	kpc	 	0.1nm	0.1nm	0.1nm	0.1nm	 	 	 	 	deg	deg
+-----	------------------	-----	-----	----	-------	------	-----	-------	-----	-----	-----	-----	------------------	--	---------------------------------------------------	---	---------	---------
+ 2857	004420.78+062143.7	 8750	58401	 820	 0.8029	44.867	104.6	       	     	 0.24	     	 0.24	004421.68+062139.9	Sp	SDSS J004420.78+062143.7 ; SDSS J004421.68+062139.9	NED	011.08658	+06.36214
+
+
+#Table	J_ApJS_265_46_table2:
+#Name: J/ApJS/265/46/table2
+#Title: The background quasars with transverse (TRA) MgII absorption lines
+#Column	Pair	(I5)	[1/10035] Pair identifier	[ucd=meta.id]
+#Column	bSDSS	(A18)	Background SDSS identifier	[ucd=meta.id;meta.main]
+#Column	Plate	(I5)	[274/11704] SDSS Plate identifier	[ucd=meta.id;instr.plate]
+#Column	MJD	(I5)	[51662/58543] SDSS Modified Julian Date of observation	[ucd=time.epoch]
+#Column	Fiber	(I4)	[1/1000] SDSS Fiber identifier	[ucd=meta.note]
+#Column	zEm	(F7.4)	[0.5/5.1] Redshift from emission lines	[ucd=src.redshift;pos.heliocentric]
+#Column	Dist	(F5.1)	[20/500] Distance	[ucd=pos.distance]
+#Column	zAbs	(F7.4)	[0.4/2.5]? Redshift from absorption lines (G1)	[ucd=src.redshift;pos.heliocentric]
+#Column	EW2798	(F5.2)	[0.17/5.13]? MgII2798{AA} equivalent width; Angstroms (G1)	[ucd=spect.line.eqWidth]
+#Column	e_EW2798	(F5.2)	[0.01/1.2] 1{sigma} uncertainty in EW2798 (G1)	[ucd=stat.error]
+#Column	EW2803	(F5.2)	[0.06/4.7]? MgII2803{AA} equivalent width; Angstroms (G1)	[ucd=spect.line.eqWidth]
+#Column	e_EW2803	(F5.2)	[0.01/1.4] 1{sigma} uncertainty in EW2803 (G1)	[ucd=stat.error]
+#Column	Sp	(A2)	Interactive DR16 spectrum from SDSS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from background SDSS identifiers (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from background SDSS identifiers (declination part)	[ucd=pos.eq.dec;meta.main]
+Pair	bSDSS	Plate	MJD	Fiber	zEm	Dist	zAbs	EW2798	e_EW2798	EW2803	e_EW2803	Sp	_RA	_DE
+ 	 	 	d	 	 	kpc	 	0.1nm	0.1nm	0.1nm	0.1nm	 	deg	deg
+-----	------------------	-----	-----	----	-------	-----	-------	-----	-----	-----	-----	--	---------	---------
+ 2855	004421.68+062139.9	 4419	55867	 916	 1.0470	104.6	       	     	 0.18	     	 0.18	Sp	011.09033	+06.36108
+

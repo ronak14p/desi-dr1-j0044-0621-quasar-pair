@@ -1,0 +1,58 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:56 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:56	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F921%2F42&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_19210042
+#Name: J/ApJ/921/42
+#Title: Gaia GraL. VI. Quadruply imaged lensed QSOs (Stern+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apj/921/42	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/921/42	    IVOID of underlying data collection
+#INFO	creator=Stern D.	    First author or institution
+#INFO	cites=bibcode:2021ApJ...921...42S	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/921/42	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.19210042	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-07-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_921_42_table2:
+#Name: J/ApJ/921/42/table2
+#Title: *Confirmed GraL quad lenses
+#Column	GraL	(A16)	GraL identifier (JHHMMSS.s+DDMMSS)	[ucd=meta.id;meta.main]
+#Column	Sep	(F4.1)	[0.7/10.1]? Maximum lens separation (1)	[ucd=pos.angDistance;stat.max]
+#Column	Night	(A5)	Observation night code (G1)	[ucd=meta.id;obs]
+#Column	PA	(I3)	[-10/352] Position angle	[ucd=pos.posAng]
+#Column	Exp	(A5)	Exposure time	[ucd=time.duration;obs.exposure]
+#Column	z	(F6.3)	[0.77/3.1]? Spectroscopic redsfhit	[ucd=src.redshift]
+#Column	Notes	(a157)	Notes	[ucd=meta.note]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+GraL	Sep	Night	PA	Exp	z	Notes	Simbad
+ 	arcmin	 	deg	s	 	 	
+----------------	----	-----	---	-----	------	-------------------------------------------------------------------------------------------------------------------------------------------------------------	------
+J024848.7+191331	 1.7	N03-K	-10	450  	 2.424	Paper III (Delchambre+ 2019, J/A+A/622/A165); Shajib+ (2019MNRAS.483.5649S)                                                                                  	Simbad
+
+#Table	J_ApJ_921_42_table6:
+#Name: J/ApJ/921/42/table6
+#Title: Invalidated GraL lens candidates (i.e., asterisms)
+#Column	GraL	(A10)	GraL position-based identifier (JHHMM+DDMM)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(A8)	Hour of Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A9)	Degree of Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Night	(A5)	Observation night code (G1)	[ucd=meta.id;obs]
+#Column	PA	(I3)	[0/356] Position Angle	[ucd=pos.posAng]
+#Column	Exp	(a11)	Exposure Time	[ucd=time.duration;obs.exposure]
+#Column	Notes	(a41)	Notes	[ucd=meta.note]
+GraL	RAJ2000	DEJ2000	Night	PA	Exp	Notes
+ 	"h:m:s"	"d:m:s"	 	deg	s	
+----------	--------	---------	-----	---	-----------	-----------------------------------------
+J0001+2040	00 01 39	+20 40 00	N05-P	 97	2x600      	quasar (z=1.542) + star
+

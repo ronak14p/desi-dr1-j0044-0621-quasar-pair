@@ -1,0 +1,75 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T16:57:53 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T16:57:53	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F776%2F136&-out.max=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_17760136
+#Name: J/ApJ/776/136
+#Title: QPQ VI. HI absorption of z~2 quasars (Prochaska+, 2013)
+#INFO	ivoid=ivo://cds.vizier/j/apj/776/136	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/776/136	    IVOID of underlying data collection
+#INFO	creator=Prochaska J.X.	    First author or institution
+#INFO	cites=bibcode:2013ApJ...776..136P	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2013	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/776/136	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.17760136	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-06-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_776_136_qpq6:
+#Name: J/ApJ/776/136/qpq6
+#Title: Quasars Probing Quasars VI (QPQ6)  redshifts and HI measurements
+#Column	f/g-Q	(A19)	Foreground quasar identifier	[ucd=meta.id;meta.main]
+#Column	Lbol	(F5.2)	[45/48]? Log of bolometric luminosity; erg/s/cm^2^ (2)	[ucd=phys.luminosity]
+#Column	b/g-Q	(A19)	Background quasar identifier	[ucd=meta.id.assoc]
+#Column	zbg	(F6.3)	[1.7/4.9] Background redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	Nq	(I3)	Number of foreground quasars associated in QPQ6	[ucd=meta.number]
+#Column	b	(I3)	[31/999] Impact parameter R_{perp}_	[ucd=src.impactParam]
+#Column	zfg	(F7.4)	[1.6/4.5] Emission line derived redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	e_zfg	(I3)	[272/794] Uncertainty in zfg	[ucd=stat.error]
+#Column	S/N	(I3)	[6/205] Signal-to-noise per rest-frame {AA} (3)	[ucd=stat.snr]
+#Column	<F2000>	(F5.2)	[0/1.2] Average flux (4)	[ucd=phot.flux]
+#Column	DelF	(F5.2)	[-0.5/1] Value defined in Equ. 4 (5)	[ucd=phot.flux;arith.ratio]
+#Column	delv	(I5)	[-1733/1553]? Velocity offset (6)	[ucd=phys.veloc;arith.diff]
+#Column	l_WLya	(A1)	Limit flag on WLya	[ucd=meta.code.error]
+#Column	WLya	(F5.2)	[0.2/23.7]? Rest equivalent width (7)	[ucd=spect.line.eqWidth]
+#Column	l_logNH	(A1)	Limit flag on logNH	[ucd=meta.code.error]
+#Column	logNH	(F5.2)	[14.3/21.3]? Log of H I column density	[ucd=phys.columnDensity]
+#Column	OT	(I2)	[-1/1]? Optical thick flag (8)	[ucd=meta.code]
+#Column	DR9Q	(I3)	Sources from Paris+, 2012, VII/269, within 2"	[ucd=meta.ref.url]
+#Column	Obs	(I3)	Display the observation log	[ucd=meta.code]
+#Column	Sloan	(a5)	Display the online SDSS data for the nearest object	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Simbad column added by the CDS	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Simbad column added by the CDS	[ucd=pos.eq.dec;meta.main]
+f/g-Q	Lbol	b/g-Q	zbg	Nq	b	zfg	e_zfg	S/N	<F2000>	DelF	delv	l_WLya	WLya	l_logNH	logNH	OT	DR9Q	Obs	Sloan	Simbad	_RA	_DE
+ 	[mW/m2]	 	 	 	kpc	 	km/s	 	 	 	km/s	 	0.1nm	 	[cm-2]	 	 	 	 	 	deg	deg
+-------------------	-----	-------------------	------	---	---	-------	---	---	-----	-----	-----	-	-----	-	-----	--	---	---	-----	------	---------	---------
+J000211.76-052908.4	46.49	J000216.66-053007.6	 3.147	  1	768	 2.8190	520	 41	 0.66	 0.06	 -152	<	 1.15	<	18.00	 0	  0	  0	Sloan	Simbad	000.54900	-05.48567
+
+#Table	J_ApJ_776_136_table2:
+#Name: J/ApJ/776/136/table2
+#Title: Journal of observations
+#Column	b/g-Q	(A19)	Background quasar identifier (1)	[ucd=meta.id.assoc]
+#Column	Obs	(a8)	Observatory	[ucd=meta.id;instr.obsty]
+#Column	Inst	(A4)	Instrument (2)	[ucd=meta.id;instr]
+#Column	Date	(A10)	Observation date (3)	[ucd=time.epoch;obs]
+#Column	Exp	(I5)	[300/16800] Exposure time (4)	[ucd=time.duration;obs.exposure]
+#Column	Nq	(I3)	Number of foreground quasars associated in QPQ6	[ucd=meta.number]
+#Column	Sloan	(a5)	Display the online SDSS data for the nearest object	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Postions from background quasar identifier (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Postions from background quasar identifier (declination part)	[ucd=pos.eq.dec;meta.main]
+b/g-Q	Obs	Inst	Date	Exp	Nq	Sloan	_RA	_DE
+ 	 	 	"Y:M:D"	s	 	 	deg	deg
+-------------------	--------	----	----------	-----	---	-----	---------	---------
+J002802.60-104936.0	Keck    	ESI 	2008-07-04	 3600	  1	Sloan	007.01083	-10.82667
+
